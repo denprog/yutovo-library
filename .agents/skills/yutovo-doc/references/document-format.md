@@ -163,10 +163,29 @@ form one calculation space**: assignments in one block are visible in the
 others, and a change re-solves all blocks of that id. A new `code_id` creates
 an isolated space.
 
-- A simple calculator or help article: **use `code_id: 1` for all blocks**
-  (this is what real documents do — e.g. all four blocks of
-  `Выполнение вычислений.yut` share `1`).
-- Use a different id only to deliberately isolate calculations.
+- **Always generate every solved block with `code_id: 1`** — one document,
+  one calculation space (this is what real documents do — e.g. all four
+  blocks of `Выполнение вычислений.yut` share `1`). Never hand out fresh
+  sequential ids and never isolate blocks via a new `code_id`.
+- **A name conflict is fixed by renaming variables, not by isolating
+  `code_id`.** If two examples assign the same name with different meanings,
+  or a numeric demo's variable would collide with a symbolic formula below,
+  give the later (or the leaking) assignment another name — including the
+  surrounding prose that mentions it.
+- Verified solver semantics (Xvfb probes, Nov 2026) — what sharing one id
+  does *not* break:
+  - Assignments flow **down the document only**. A later block may reassign
+    `n = 30` after an earlier `n = 20`: earlier blocks keep their displayed
+    results (solve order follows document order). True for plain variables
+    and for functions (`f(x) = …` reassigned below keeps old results above).
+  - Repeating the same name/value in several blocks is harmless.
+  - The native `LIMIT` element binds its variable: `lim_{x→0} sin(x)/x`
+    below an `x = 5` assignment still solves (the formal `x` is shadowed).
+  - **The derivative fraction does *not* bind its variable**: an assigned
+    `x` above makes `d(x²)/dx` below fail with `Parser error: Incorrect
+    operation` (the solver substitutes the value into the formal slot). This
+    is the one real hazard — rename the numeric assignment (e.g. the point
+    value `x = 2` → `a = 2`) so the symbol stays free for `d/dx`.
 
 ### Real example (calculator, trimmed)
 
@@ -264,6 +283,9 @@ either way.
 | 7 | SYMBOLIC_REAL | `SYMBOLIC_REAL_RESULT` (45) |
 | 8 | SYMBOLIC_RATIONAL | `SYMBOLIC_RATIONAL_RESULT` (46) |
 | 9 | SYMBOLIC_COMPLEX | `SYMBOLIC_COMPLEX_RESULT` (47) |
+| 10 | VECTOR_REAL | `VECTOR_REAL_RESULT` (63) |
+| 11 | VECTOR_RATIONAL | `VECTOR_RATIONAL_RESULT` (64) |
+| 12 | VECTOR_COMPLEX | `VECTOR_COMPLEX_RESULT` (65) |
 
 `AUTO_RESULT` carries a full inline copy of the result configs (see example
 above) — copy it from a similar equation and adjust. Optional extras seen in
@@ -291,7 +313,7 @@ Verified against real library documents:
 | `EQUAL`…`NOT_EQUAL` (67–72) | `[CODE_ROW left, SHAPE, CODE_ROW right]` — see "Comparison elements" below |
 
 Operators and brackets (`PLUS` 11, `MINUS` 12, `MULTIPLY` 13, `COMMA` 38,
-brackets 19/20/40/41) are `OnlyShapeFormula` elements: **one `SHAPE` child
+brackets 19/20/40/41/73/74) are `OnlyShapeFormula` elements: **one `SHAPE` child
 plus a `symbol` string field** (older saved files may carry extra `SHAPE`s —
 `AfterFromJson` trims them to one on load, so one is the canonical form):
 
@@ -302,6 +324,8 @@ plus a `symbol` string field** (older saved files may carry extra `SHAPE`s —
 { "type": 38, "elements": [ {"type":10,"elements":[]} ], "symbol": "," }
 { "type": 19, "elements": [ {"type":10,"elements":[]} ], "symbol": "(" }
 { "type": 20, "elements": [ {"type":10,"elements":[]} ], "symbol": ")" }
+{ "type": 73, "elements": [ {"type":10,"elements":[]} ], "symbol": "|" }
+{ "type": 74, "elements": [ {"type":10,"elements":[]} ], "symbol": "|" }
 ```
 
 `symbol` is validated on load (exactly one char, not checked against the
@@ -332,6 +356,116 @@ Both operand rows must be non-empty, otherwise the equation reports
 
 The comparison always wraps itself in parentheses when serialized — "the
 calculator parses a comparison only in parentheses" (`formulas/comparison.cpp`).
+
+## Module brackets (types 73–74)
+
+`OPEN_MODULE_BRACKET` (73) and `CLOSE_MODULE_BRACKET` (74) — the vertical
+bars `|…|` added in Nov 2026 editor builds. Layout is exactly the round
+bracket's: one `SHAPE` child plus `"symbol": "|"` (see the list above).
+Put the pair as siblings around the operand row content, directly in the
+`CODE_ROW` — there is no wrapper element:
+
+```json
+{ "type": 7, "elements": [
+    { "type": 73, "elements": [ {"type":10,"elements":[]} ], "symbol": "|" },
+    { "type": 8, "elements": "PQ", "format_id": "<code format>", "can_merge": true },
+    { "type": 74, "elements": [ {"type":10,"elements":[]} ], "symbol": "|" }
+] }
+```
+
+**When to use the bars instead of a function call.** The bars mean the
+absolute value of a number, the modulus of a complex number, the norm of a
+vector, or the determinant of a matrix denoted by a symbol (`|A|`, `|A−λE|`;
+a literal matrix uses the `DETERMINANT` element instead). The calculator
+parses `|expr|` natively and picks the meaning from the operand type, so:
+
+- write `|x|`, `|Q−P|`, `|a×b|` with bracket elements — in solved equations
+  and in display `TEXT_BLOCK`s alike;
+- never call `abs()` or `norm()` in formulas — that is the legacy spelling
+  the bars replace;
+- never put `|` inside a `CODE_STRING` — the bar is an element, like every
+  other bracket;
+- ordinary functions (`sin`, `dot`, `cross`, `normalize`, `limit`, …) keep
+  round brackets — only the module has bar notation.
+
+A `DETERMINANT` element (61) with a literal matrix and a module pair around
+a matrix *symbol* are both `|…|` visually; prefer the element when the
+matrix is written out, the bars when it is named.
+
+## Roots: `SQUARE_ROOT` (16) and `NTH_ROOT` (17)
+
+The radical sign is a native element, exactly like the fraction bar or the
+module bars. `SquareRoot::ToParserString` emits `sqrt(` + radicand + `)`
+itself, and `NthRoot` emits `root(radicand, degree)` — so:
+
+- `SQUARE_ROOT` (16): children `[SHAPE, CODE_ROW radicand]`. Verbatim — √(a² + b²):
+
+```json
+{ "type": 16, "elements": [
+    { "type": 10, "elements": [] },
+    { "type": 7, "elements": [
+        { "type": 15, "elements": [ { "type": 7, "elements": [ { "type": 8, "elements": "a", "format_id": "<code format>", "can_merge": true } ] },
+                                    { "type": 10, "elements": [] },
+                                    { "type": 7, "elements": [ { "type": 8, "elements": "2", "format_id": "<code format>", "can_merge": true } ] } ] },
+        { "type": 11, "elements": [ { "type": 10, "elements": [] } ], "symbol": "+" },
+        { "type": 15, "elements": [ … POWER b² … ] }
+      ] }
+  ] }
+```
+
+- `NTH_ROOT` (17): children `[CODE_ROW degree, SHAPE, CODE_ROW radicand]`;
+  serializes to `root(radicand, degree)`.
+- **Never spell the call as strings**: a `CODE_STRING "sqrt"` followed by
+  bracket elements is the legacy form — the element replaces the whole
+  `sqrt(…)` sequence, in solved equations and in display `TEXT_BLOCK`s alike.
+- **No `√` character in prose.** Arial prose never carries the radical glyph:
+  when a sentence needs a root formula, restructure — prose announces, a
+  `TEXT_BLOCK` with the native `SQUARE_ROOT` shows the formula, prose
+  continues (the same pattern as compound fractions). A prose mention may
+  say «корень из 13» in words, but not `√13`.
+
+## Vectors and matrices: round brackets (types 19/20)
+
+Since 26 Nov 2026 the calculator declares vectors **in round brackets**:
+the `array` rule of the Vector/Matrix parsers is
+`hold['(' >> -(expression % ',') >> ')']` (`yutovo-calculator`, «Declare
+vector using round brackets»). Square brackets are no longer vector syntax.
+
+- **Vector literal** `(3, 4)`: `OPEN_ROUND_BRACKET` (19) + operand elements
+  separated by `COMMA` (38) + `CLOSE_ROUND_BRACKET` (20), as siblings in the
+  `CODE_ROW`:
+
+```json
+{ "type": 7, "elements": [
+    { "type": 19, "elements": [ { "type": 10, "elements": [] } ], "symbol": "(" },
+    { "type": 8, "elements": "3", "format_id": "<code format>", "can_merge": true },
+    { "type": 38, "elements": [ { "type": 10, "elements": [] } ], "symbol": "," },
+    { "type": 8, "elements": "4", "format_id": "<code format>", "can_merge": true },
+    { "type": 20, "elements": [ { "type": 10, "elements": [] } ], "symbol": ")" }
+  ] }
+```
+
+- **Matrix literal** `((1, 2), (3, 4))`: a vector whose components are
+  parenthesized row vectors — or the native `MATRIX` element (60), which is
+  what the editor toolbar inserts; `Matrix::BuildParserString` serializes it
+  to `((a,b),(c,d))` itself. Prefer the `MATRIX` element for written-out
+  matrices (the calculator docs `Математика/Матрицы/` use it).
+- **The vector norm is module bars** `|a|` (types 73/74), never `norm()` or
+  `abs()`; the determinant of a matrix named by a symbol is `|A|` likewise.
+- Vector functions keep round brackets as ordinary calls: `dot(a, b)`,
+  `cross(a, b)`, `angle(a, b)`, `normalize(a)`; matrix functions:
+  `transpose(A)`, `inverse(A)`, `det(A)`, `trace(A)`, `rank(A)`, `rref(A)`.
+- Vector/matrix equations use `result_type` 10–12 (`VECTOR_REAL`,
+  `VECTOR_RATIONAL`, `VECTOR_COMPLEX`); the `VECTOR` element (66) is a
+  *notation* only — an arrow over a row, serialized as the bare row content —
+  for geometric display, not for declaring literals.
+- **Square brackets (40/41) remain valid only for real arrays** (the
+  `Array<Real>` parser still reads `[a, b, c]`, result type 6/`ARRAY_REAL`,
+  see `Справка/Вычисления/Массивы.yut`). Do not use them for vectors or
+  matrices anywhere — formulas, display blocks or prose.
+- Prose mentions of calculator syntax follow the same spelling: «вектор
+  (3, 4)», «матрица ((1, 2), (3, 4))» — with round brackets and commas;
+  the semicolon form `(a₁; a₂)` stays for geometric coordinate notation.
 
 ## Formulas are native end-to-end
 

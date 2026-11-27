@@ -65,6 +65,13 @@ These come from how every existing document is built; follow them for new ones.
 
 The editor has a fixed notation set. Documents must not invent alternatives:
 
+- **Every solved block gets `code_id: 1`** — one document, one calculation
+  space. Never isolate blocks with fresh ids; a name conflict between
+  examples is resolved by renaming variables (see the `code_id` section in
+  `references/document-format.md` for the verified solver semantics — in
+  particular, an assigned `x` breaks derivative fractions `d(…)/dx` below,
+  while `LIMIT` and cross-block reassignments are safe).
+
 - **Derivative = Leibniz fraction.** Write derivatives as the `d/dx` fraction
   (`DIVISION` with `d` tokens, higher order `d²/dx²` — see
   `references/document-format.md`). Do **not** use the `derivative(...)` function
@@ -94,6 +101,40 @@ The editor has a fixed notation set. Documents must not invent alternatives:
   is a syntax error. Display signs: `= < > ⩾ ⩽ ≠` (U+2A7E/U+2A7D for the
   or-equal signs — FreeMono has them); in prose (Arial) write `≤ ≥ ≠`
   instead, Arial lacks U+2A7D/U+2A7E.
+- **Module / absolute value = native module brackets (types 73–74).** The
+  absolute value of a number, the modulus of a complex number, the norm of
+  a vector and the determinant of a matrix *named by a symbol* (`|A|`,
+  `|A−λE|`) are written with the `OPEN_MODULE_BRACKET`/`CLOSE_MODULE_BRACKET`
+  elements — round-bracket layout with `"symbol": "|"` (see
+  `references/document-format.md`). Never call `abs()` or `norm()` in a
+  formula — that is the legacy spelling the bars replace — and never put
+  `|` inside a `CODE_STRING`: the bar is an element like every other
+  bracket. A literal written-out matrix keeps the `DETERMINANT` element
+  (61); only matrices denoted by a symbol take the bars. Ordinary functions
+  (`sin`, `dot`, `cross`, `normalize`, …) keep round brackets.
+- **Roots = native radical elements (types 16/17).** The square root is the
+  `SQUARE_ROOT` element — `[SHAPE, CODE_ROW radicand]` — and the n-th root
+  is `NTH_ROOT` (`[CODE_ROW degree, SHAPE, CODE_ROW radicand]`); see
+  `references/document-format.md`. The elements serialize to `sqrt(…)` /
+  `root(…)` themselves, so never spell the call as a `CODE_STRING "sqrt"` +
+  brackets — in solved equations **and in display `TEXT_BLOCK`s** alike.
+  The `√` character is equally forbidden in prose: a sentence that needs a
+  root formula is restructured — prose announces → `TEXT_BLOCK` with the
+  native element → prose continues (or the formula is phrased in words,
+  «корень из 13», when a block would be overkill).
+- **Vectors and matrices are declared in round brackets.** Since 26 Nov 2026
+  the calculator parses vector literals as `(1, 2, 3)` — `OPEN_ROUND_BRACKET`
+  (19) + operands with `COMMA` (38) + `CLOSE_ROUND_BRACKET` (20) — and matrix
+  literals as `((1, 2), (3, 4))` or the native `MATRIX` element (60), which
+  serializes to that form itself. Square-bracket elements (40/41) are **not**
+  vector syntax anymore; they remain valid only for *real arrays*
+  (`Array<Real>`, result type 6 — see `Справка/Вычисления/Массивы.yut`).
+  Vector/matrix equations use `result_type` 10–12; the norm of a vector and
+  the determinant of a symbol-named matrix are module bars `|a|`, `|A|`
+  (types 73–74), never `norm()`/`abs()`/`det()` bars spelled as calls. Prose
+  follows the same spelling: «вектор (3, 4)», «матрица ((1, 2), (3, 4))»;
+  the semicolon form `(a₁; a₂)` is geometric coordinate notation, not
+  calculator input.
 - **Formulas are native end-to-end.** Inside code blocks every bracket,
   comma, `+`, `-`, multiplication, assignment and comparison is an element;
   `CODE_STRING`s carry **only identifiers and numbers** (a call is `["if",
@@ -201,6 +242,10 @@ id component (paragraph index) shifts.
        grep -iE "not parsed|Solver error"
    ```
 
+   Batch/validation runs must disable the update check: launch through
+   `tools/desktop_run.sh <file.yut>` (isolated HOME with
+   `System/check_for_updates=false`); see "Workflow Rules" in `AGENTS.md`.
+
    - The desktop opens **one** document per launch (pass a single file, one
      run per file); the log names the file only for load errors, not solver
      errors.
@@ -248,16 +293,24 @@ id component (paragraph index) shifts.
 - [ ] (translations) imaginary unit is `j` in ru, `i` elsewhere; new `file_guid`
 - [ ] notation: derivatives as d/dx fractions (no `derivative()` where a
       fraction exists, no primes), limits as native `LIMIT` elements
-      (no lim+subscript, never inline in prose), subscripts as `SUBSCRIPT`
+      (no lim+subscript, never inline in prose), roots as native
+      `SQUARE_ROOT`/`NTH_ROOT` elements (no `sqrt`/`root` strings, no `√`
+      character in prose), vectors/matrices in round brackets `(1, 2, 3)` /
+      `((1, 2), (3, 4))` or the `MATRIX` element (square brackets 40/41 are
+      real-array syntax only), subscripts as `SUBSCRIPT`
       elements, comparisons as native comparison elements 67–72
-      (no `== < > <= >= <>` inside `CODE_STRING`s), formulas native
+      (no `== < > <= >= <>` inside `CODE_STRING`s), module/absolute value as
+      native module brackets 73–74 (no `abs()`/`norm()` calls, no `|` inside
+      `CODE_STRING`s), formulas native
       end-to-end (brackets/commas/`+ - ·`/assignments as elements,
       `CODE_STRING`s only identifiers and numbers)
 - [ ] prose: text paragraphs' rows are `ROW` (3); no Unicode
       super/subscript chars (⁻⁶, ₀ — use format runs); no `a_n` underscore
-      indices (use subscript-format runs); compound fractions, function
+      indices (use subscript-format runs); no `√` character (root formulas
+      go to `TEXT_BLOCK`s); compound fractions, function
       definitions with fractions/exponents and inline limits are in
-      `TEXT_BLOCK`s
+      `TEXT_BLOCK`s; calculator-syntax mentions of vectors/matrices use
+      round brackets, not square ones
 - [ ] no empty/padded `CODE_STRING`s, no redundant grouping brackets in
       fractions and exponents, no prose inside formula strings
 - [ ] examples open with a `Пример`-format paragraph reading `Пример:`;

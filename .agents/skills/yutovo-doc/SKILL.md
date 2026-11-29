@@ -198,7 +198,9 @@ The editor has a fixed notation set. Documents must not invent alternatives:
   `"marker_format_id"` — normally the same UUID as the paragraph format's
   `default_string_format`. The bullet glyph must NOT be repeated in the text.
   `paragraph_formats` holds a marker variant of the format (same localized
-  `name`, same fields, plus `"marker": "•"`). Do not confuse these with the
+  `name`, same fields, plus `"marker": "•"`) — this same-name pair is the one
+  sanctioned "duplicate"; see the duplicate check in "Validation". Do not
+  confuse these with the
   `"█"` cursor placeholder on `CODE_PARAGRAPH`s in saved files — never add
   that one by hand.
 - **"Пример" paragraphs** are ordinary paragraphs with format `Пример` whose
@@ -233,8 +235,35 @@ id component (paragraph index) shifts.
 ## Validation
 
 1. `jq empty <file>.yut` — must parse.
-2. Check every internal link target exists (see `references/navigation.md`).
-3. Open the file with `yutovo-desktop` headless — it must load without
+2. Check for duplicate format entries. In `paragraph_formats` a name may
+   appear **at most twice** — the plain format plus one marker variant of it
+   (same fields plus `"marker"`); this pair is the sanctioned list mechanism,
+   not a duplicate. Anything else (identical marker-less entries repeated,
+   same name with different fields, several marker variants) is editor-save
+   junk — collapse it to one plain entry (+ one marker variant if the document
+   has bullet lists). In `string_formats` every `id` must be unique.
+   Visually identical entries with different UUIDs are normal corpus style
+   and not duplicates.
+
+   ```bash
+   python3 - <file>.yut <<'EOF'
+   import json, sys, collections
+   doc = json.load(open(sys.argv[1]))
+   by_name = collections.defaultdict(list)
+   for f in doc["paragraph_formats"]:
+       by_name[f["name"]].append(f)
+   for name, group in by_name.items():
+       plain = [f for f in group if "marker" not in f]
+       marked = [f for f in group if "marker" in f]
+       assert len(plain) == 1 and len(marked) <= 1, \
+           f"paragraph_formats '{name}': {len(group)} entries"
+   ids = [f["id"] for f in doc["string_formats"]]
+   assert len(ids) == len(set(ids)), "string_formats: duplicate id"
+   EOF
+   ```
+
+3. Check every internal link target exists (see `references/navigation.md`).
+4. Open the file with `yutovo-desktop` headless — it must load without
    `document not parsed`, and ideally solve without `Solver error`:
 
    ```bash
@@ -277,14 +306,18 @@ id component (paragraph index) shifts.
      blocks (split each `CODE_BLOCK` into a one-block document and run those),
      and treat a whole-document error that does not reproduce across runs as
      build noise.
-4. For `.yut.in` files: `cpp -P -x c <file>.yut.in /tmp/out.json && jq empty /tmp/out.json`
-   must produce valid JSON (run twice, with and without `-DWEB`).
+5. For `.yut.in` files: `cpp -P -x c <file>.yut.in /tmp/out.json && jq empty /tmp/out.json`
+   must produce valid JSON (run twice, with and without `-DWEB`). Run the
+   duplicate check (step 2) on each preprocessed variant, not on the `.in`
+   source — both branches carry their own copy of `paragraph_formats`.
 
 ## Final checklist
 
 - [ ] `file_guid` is a fresh UUID; `config.language` matches the folder
 - [ ] `paragraph_formats` contains every `format_name` referenced in the text,
       with localized names
+- [ ] no duplicate formats: each `paragraph_formats` name at most twice
+      (plain + marker variant), `string_formats` ids unique
 - [ ] every `format_id` matches a `string_formats` UUID
 - [ ] ids dense and matching the tree; `caret` points to an existing STRING
 - [ ] `selection` is `[]`

@@ -147,6 +147,46 @@ Hierarchy (strict):
 PARAGRAPH (2) → ROW (3) → CODE_BLOCK (5) → CODE_PARAGRAPH (6) → CODE_ROW (7) → CODE_STRING (8) / formula elements
 ```
 
+**The `CODE_ROW` (7) layer is mandatory.** Every `CODE_PARAGRAPH` (6)
+contains a `CODE_ROW` (corpus style: exactly one), and the equation,
+assignment or plain formula sits inside that row — `6 → 7 → 18/27/…`.
+Putting the formula directly under (6) is a structural error that the
+loader tolerates but the editor does not. The most severe consequence hits
+**assignments**: `Assignment::IsPartOfFormula()`
+(`yutovo-editor/src/formulas/assignment.cpp`) treats an assignment as a
+standalone statement only when its parent is a `CODE_ROW` inside a
+`CODE_PARAGRAPH`; a bare assignment under (6) is classified as part of an
+enclosing formula and is **silently never sent to the solver** — the
+variable is not registered, every reference in the block reports
+«Неизвестный идентификатор», and the assignment line itself shows no error
+(verified 30 Nov 2026 on `Векторы.yut`: two identical blocks, `6 → 27` vs
+`6 → 7 → 27` — only the second computes). Two further defects of the bare
+shape: with no row in the paragraph the current format inside the block
+resolves to Arial (the wrapper paragraph's «Основной текст»), so newly
+typed text and formulas come out Arial, and deleting the «=» of such an
+equation sprawls the content across paragraphs instead of collapsing the
+row. When generating or editing code blocks, always emit:
+
+```json
+{ "type": 6, "format_name": "Код", "format_alignment": 0,
+  "elements": [ { "type": 7, "elements": [ /* one equation/assignment */ ] } ] }
+```
+
+A quick audit command (must print nothing for ordinary documents; graph
+documents legitimately keep `GRAPH_*` children in their own code
+paragraphs):
+
+```bash
+jq -r '.. | objects | select(.type? == 6) | .elements[]? | select(.type? != 7) | .type' <file>.yut
+```
+
+**Fonts under a `CODE_BLOCK` are FreeMono.** `CODE_STRING`s reference a
+FreeMono format — FreeMono 14 (the «Код» paragraph default) for normal
+code; `MATRIX`/`DETERMINANT` cell rows use the smaller FreeMono 12 and
+carry `level: 2` (the style the editor itself writes for matrix cells). An
+Arial `format_id` inside code shows the wrong font around formulas and
+leaks into newly typed input — never place one there.
+
 - Never mix `STRING` (4) and code/formula elements in the same `ROW`.
 - `CODE_PARAGRAPH` has `format_name` = the code format (`Код`) and usually
   `format_alignment: 0`.
@@ -260,7 +300,18 @@ either way.
 ## Assignments and equations
 
 - `ASSIGNMENT` (27): `[CODE_ROW left, SHAPE, CODE_ROW right]`, optional
-  `auto_solve: true` (recalculate when dependencies change).
+  `auto_solve: true` (recalculate when dependencies change). The assignment
+  itself must sit inside its paragraph's `CODE_ROW` — `6 → 7 → 27` (see the
+  hierarchy note above: a bare `6 → 27` never registers the variable).
+- **Name variables clear of unit identifiers.** Units are reserved names in
+  the calculator (`yutovo-calculator/src/parser.h`, tables
+  `si_units`/`other_units`/`russian_units`/`us_units`); the single letters
+  `a`, `l`, `g`, `m`, `s`, `A`, `K`, `S`, `V`, `F`, `H`, `T`, `W`, `C`,
+  `J`, `N` are taken in every locale (the English unit set stays active
+  even for `config.language: 2` documents). Assigning to one is silently
+  rejected — references give «Неизвестный идентификатор», calls on it
+  (`normalize(a)`) give «Некорректная операция» (verified 30 Nov 2026:
+  `a/l/m/s` fail, `b/v/av` work). Use `av`, `b`, `v`, `x`, `vec`, …
 - `EQUATION` (18): same layout `[CODE_ROW left, SHAPE, CODE_ROW right]`, must
   have `result_type`, and the right `CODE_ROW` contains exactly one result
   element. Must be inside a `CODE_BLOCK`.
@@ -292,6 +343,13 @@ above) — copy it from a similar equation and adjust. Optional extras seen in
 calculators: `unit: "(мин)"` on individual result configs, and `with_angle_measure`
 on symbolic complex configs. `results_order` may be a subset of the document
 default (e.g. `[1,2,3,4,6]` to stop auto-advance at arrays).
+
+Choose vector result types by the actual value: `normalize`, norms and most
+vector arithmetic produce irrational **real** vectors, for which
+`result_type` 11 (`VECTOR_RATIONAL`) fails with «Некорректная операция»
+(verified 30 Nov 2026). Default to 10 (`VECTOR_REAL`) or 5 (`AUTO`);
+reserve 11 for results that are exactly rational (integer/fraction
+vectors).
 
 ## Formula element child layouts
 

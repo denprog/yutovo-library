@@ -311,6 +311,19 @@ Translation Rules in `AGENTS.md`:
 - **Imaginary unit**: `j` in ru, `i` elsewhere — also what the editor
   inserts into symbolic results based on `config.language`
   (`formulas/result.cpp`).
+- **Identity matrix: `E` in Russian texts, `I` in every other language** — in
+  prose, in display `TEXT_BLOCK` formulas and in solved `CODE_STRING`s alike
+  (ru `|A−λE|` → en `|A−λI|`; `A−2·E` → `A−2·I`, identity matrices `E` → `I`).
+  Convert it when translating, like units and `ln`/`log`.
+- **Labels inside embedded images are part of the translation.** A `type 34`
+  picture whose bitmap carries text (figure titles, curve labels, legends) must
+  not be copied verbatim into another language: regenerate the picture with
+  localized labels in the corpus matplotlib style and embed the new
+  `image_base64` (working example: `tools/trans/fig_geom.py`, which regenerates
+  the seven «Геометрический смысл» figures per locale). Keep the canvas size and
+  the corpus colors/grid; translated labels are longer than the Russian ones, so
+  place them where they cannot cross axes, curves or other labels (figure
+  titles go above the axes frame, equation labels on a white backing).
 - Locale-independent identifiers: `pi`/`π`, `e`, `∞` (never `infinity`),
   `nan`, and the currency symbols `₽ $ € ¥ ₹ R$` — valid units in every
   locale (ru additionally `Р`, `коп`, `доллар`, `цент`; non-ru `kop`,
@@ -357,6 +370,13 @@ Translation Rules in `AGENTS.md`:
   that one by hand.
 - **"Пример" paragraphs** are ordinary paragraphs with format `Пример` whose
   text starts with `Пример:` (localized).
+- **Wording: «кликните «Показать результат»», never «нажмите кнопку
+  «Показать результат»»** — «Показать результат» is not a button.
+- **The instruction sentence is written once per document.** If the text
+  already contains «Вычислите ответ самостоятельно, а затем кликните
+  «Показать результат», чтобы свериться.», do not duplicate this phrase before
+  later interactive blocks — the first occurrence covers the whole document;
+  subsequent tasks get a plain lead-in (or none).
 - **One paragraph usually has one `ROW`** with all its strings. Multiple `ROW`s
   inside a paragraph correspond to hard line breaks — allowed, but not needed
   for new text (the editor re-wraps automatically).
@@ -483,6 +503,8 @@ id component (paragraph index) shifts.
       trig short forms converted outside ru (`tg`→`tan`, `ctg`→`cot`,
       `sh`→`sinh`, `ch`→`cosh`, `th`→`tanh`, `arctg`→`arctan`,
       `cosec`→`csc`);
+      identity matrix `E`→`I` outside ru; labels inside embedded images
+      localized (pictures regenerated, not copied);
       new `file_guid`
 - [ ] notation: derivatives as d/dx fractions (no `derivative()` where a
       fraction exists, no primes), limits as native `LIMIT` elements

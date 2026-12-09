@@ -1,0 +1,1438 @@
+{
+    "file_guid": "946d1bd6-7f4c-4c68-9e87-44505012d0a7",
+    "config": {
+        "language": 2,
+        "use_tabs": true,
+        "tab_spaces": 4,
+        "scale": 1.0,
+        "real_result": {
+            "precision": 3,
+            "exp": 10,
+            "default_angle_measure": 0,
+            "result_angle_measure": 0,
+            "show_angle_measure": false
+        },
+        "integer_result": {
+            "result_notation": 2,
+            "default_notation": 2,
+            "show_notation": true
+        },
+        "rational_result": {
+            "fraction_form": 0
+        },
+        "complex_result": {
+            "precision": 3,
+            "exp": 10,
+            "default_angle_measure": 0,
+            "result_angle_measure": 0,
+            "show_angle_measure": false,
+            "form": 0,
+            "max_count": 10
+        },
+        "auto_result": {
+            "result_auto_advance": true,
+            "results_order": [
+                1,
+                2,
+                3,
+                4,
+                6,
+                10,
+                11,
+                12,
+                7,
+                8,
+                9
+            ],
+            "results_enabled": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+            ],
+            "real_config": {
+                "precision": 3,
+                "exp": 10,
+                "default_angle_measure": 0,
+                "result_angle_measure": 0,
+                "show_angle_measure": false
+            },
+            "integer_config": {
+                "result_notation": 2,
+                "default_notation": 2,
+                "show_notation": true
+            },
+            "rational_config": {
+                "fraction_form": 0
+            },
+            "complex_config": {
+                "precision": 3,
+                "exp": 10,
+                "default_angle_measure": 0,
+                "result_angle_measure": 0,
+                "show_angle_measure": false,
+                "form": 0,
+                "max_count": 10
+            },
+            "array_real_config": {
+                "precision": 3,
+                "exp": 10,
+                "default_angle_measure": 0,
+                "result_angle_measure": 0,
+                "show_angle_measure": true
+            },
+            "symbolic_real_config": {
+                "precision": 3,
+                "exp": 10,
+                "default_angle_measure": 0,
+                "result_angle_measure": 0,
+                "show_angle_measure": true
+            },
+            "symbolic_rational_config": {
+                "fraction_form": 0
+            },
+            "symbolic_complex_config": {
+                "precision": 3,
+                "exp": 10,
+                "default_angle_measure": 0,
+                "result_angle_measure": 0,
+                "show_angle_measure": true,
+                "form": 0,
+                "max_count": 10
+            }
+        },
+        "include_documents": []
+    },
+    "string_formats": [
+        {
+            "id": "cff20efb-e41a-44ec-aa65-3eab6473c2b6",
+            "family": "Arial",
+            "size": 14,
+            "bold": false,
+            "italic": false,
+            "underline": false,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190080,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        },
+        {
+            "id": "ee052624-dc3b-442c-825f-cf625b0631c7",
+            "family": "FreeMono",
+            "size": 14,
+            "bold": false,
+            "italic": false,
+            "underline": false,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190080,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        },
+        {
+            "id": "71b8e4a0-82b1-47a6-aadf-ef21fb5b5518",
+            "family": "Arial",
+            "size": 16,
+            "bold": true,
+            "italic": false,
+            "underline": false,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190080,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        },
+        {
+            "id": "72c114e0-ecf2-4f18-a510-3a5e29bd4d44",
+            "family": "FreeMono",
+            "size": 14,
+            "bold": false,
+            "italic": false,
+            "underline": false,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190080,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        },
+        {
+            "id": "25375d1d-ffd5-4bde-94e3-4b3f1fae030f",
+            "family": "Arial",
+            "size": 14,
+            "bold": false,
+            "italic": false,
+            "underline": false,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190080,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        },
+        {
+            "id": "21a107f6-65f7-4591-bd87-78c562564034",
+            "family": "Arial",
+            "size": 14,
+            "bold": false,
+            "italic": true,
+            "underline": false,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190080,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        },
+        {
+            "id": "0fbf9876-e27a-444d-bc03-0b6df602bce4",
+            "family": "Arial",
+            "size": 14,
+            "bold": false,
+            "italic": false,
+            "underline": false,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190080,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        },
+        {
+            "id": "fb2a0b22-0c9c-4a13-87dd-caa124a444db",
+            "family": "Arial",
+            "size": 16,
+            "bold": true,
+            "italic": false,
+            "underline": false,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190080,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        },
+        {
+            "id": "262190fd-a746-41c0-b8c0-0317a6836180",
+            "family": "Arial",
+            "size": 14,
+            "bold": false,
+            "italic": true,
+            "underline": false,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190080,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        },
+        {
+            "id": "7931aa4d-5a32-4495-bfcd-c168bcb52ded",
+            "family": "FreeMono",
+            "size": 14,
+            "bold": false,
+            "italic": false,
+            "underline": false,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190080,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        },
+        {
+            "id": "e2d6b7b0-4f0a-4e7d-bcd5-ccde790664c7",
+            "family": "Arial",
+            "size": 14,
+            "bold": false,
+            "italic": false,
+            "underline": true,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190335,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        }
+    ],
+    "paragraph_formats": [
+        {
+            "name": "Основной текст",
+            "alignment": 0,
+            "word_wrap": 1,
+            "line_spacing": 5,
+            "indent_before": 10,
+            "indent_after": 10,
+            "indent_first_line": 0,
+            "spacing_before": 10,
+            "spacing_after": 10,
+            "default_string_format": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+        },
+        {
+            "name": "Заголовок 1",
+            "alignment": 0,
+            "word_wrap": 1,
+            "line_spacing": 5,
+            "indent_before": 10,
+            "indent_after": 10,
+            "indent_first_line": 0,
+            "spacing_before": 10,
+            "spacing_after": 10,
+            "default_string_format": "95dffcb1-4772-4069-be36-9fb992af4cae"
+        },
+        {
+            "name": "Заголовок 2",
+            "alignment": 0,
+            "word_wrap": 1,
+            "line_spacing": 5,
+            "indent_before": 10,
+            "indent_after": 10,
+            "indent_first_line": 0,
+            "spacing_before": 10,
+            "spacing_after": 10,
+            "default_string_format": "06f9c17f-7a79-44be-a700-1404ceb5b594"
+        },
+        {
+            "name": "Заголовок 3",
+            "alignment": 0,
+            "word_wrap": 1,
+            "line_spacing": 5,
+            "indent_before": 10,
+            "indent_after": 10,
+            "indent_first_line": 0,
+            "spacing_before": 10,
+            "spacing_after": 10,
+            "default_string_format": "51fde788-fffb-4155-a89a-a24bed69640d"
+        },
+        {
+            "name": "Заголовок 4",
+            "alignment": 0,
+            "word_wrap": 1,
+            "line_spacing": 5,
+            "indent_before": 10,
+            "indent_after": 10,
+            "indent_first_line": 0,
+            "spacing_before": 10,
+            "spacing_after": 10,
+            "default_string_format": "fb2a0b22-0c9c-4a13-87dd-caa124a444db"
+        },
+        {
+            "name": "Пример",
+            "alignment": 0,
+            "word_wrap": 1,
+            "line_spacing": 5,
+            "indent_before": 10,
+            "indent_after": 10,
+            "indent_first_line": 0,
+            "spacing_before": 10,
+            "spacing_after": 10,
+            "default_string_format": "262190fd-a746-41c0-b8c0-0317a6836180"
+        },
+        {
+            "name": "Моноширинный",
+            "alignment": 0,
+            "word_wrap": 1,
+            "line_spacing": 5,
+            "indent_before": 10,
+            "indent_after": 10,
+            "indent_first_line": 0,
+            "spacing_before": 10,
+            "spacing_after": 10,
+            "default_string_format": "5c4f7a6a-05e4-4dae-80d5-a089fd0f4e00"
+        },
+        {
+            "name": "Код",
+            "alignment": 0,
+            "word_wrap": 0,
+            "line_spacing": 2,
+            "indent_before": 2,
+            "indent_after": 2,
+            "indent_first_line": 0,
+            "spacing_before": 2,
+            "spacing_after": 2,
+            "default_string_format": "7931aa4d-5a32-4495-bfcd-c168bcb52ded"
+        },
+        {
+            "name": "Основной текст",
+            "alignment": 0,
+            "word_wrap": 1,
+            "line_spacing": 5,
+            "indent_before": 10,
+            "indent_after": 10,
+            "indent_first_line": 0,
+            "spacing_before": 10,
+            "spacing_after": 10,
+            "default_string_format": "cff20efb-e41a-44ec-aa65-3eab6473c2b6",
+            "marker": "•"
+        }
+    ],
+    "text": {
+        "id": "0",
+        "type": 1,
+        "elements": [
+            {
+                "id": "0,0",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,0,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,0,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Вектор — это математический объект, у которого есть и длина, и направление. Знакомые нам числа: температура, масса, стоимость — полностью описываются одним значением. Такие величины называют ",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            },
+                            {
+                                "id": "0,0,0,1",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "скалярами",
+                                "format_id": "21a107f6-65f7-4591-bd87-78c562564034"
+                            },
+                            {
+                                "id": "0,0,0,2",
+                                "type": 4,
+                                "level": 1,
+                                "elements": ". Но вектор характеризуется не только величиной (длиной), но и направлением; то же самое можно сказать о скорости автомобиля, о силе, толкающей тело, о перемещении путешественника по карте. Для таких величин числа (скаляра) недостаточно — нужен вектор.",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Основной текст"
+                    }
+                ],
+                "format_name": "Основной текст",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,1",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,1,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,1,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Это руководство ведёт от наглядной геометрии направленных отрезков до линейной независимости и замен базиса. Документы содержат интерактивные задачи: сначала посчитайте ответ сами, затем кликните «Показать результат» и сверьтесь. Любой документ вы можете редактировать — вносить свои правки, вычислять выражения, а затем сохранить. Начнём с самого простого — что такое вектор геометрически.",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Основной текст"
+                    }
+                ],
+                "format_name": "Основной текст",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,2",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,2,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,2,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Направленный отрезок",
+                                "format_id": "fb2a0b22-0c9c-4a13-87dd-caa124a444db"
+                            }
+                        ],
+                        "format_name": "Заголовок 4"
+                    }
+                ],
+                "format_name": "Заголовок 4",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,3",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,3,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,3,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Возьмём на плоскости две точки: начало A и конец B. Отрезок, у которого известно, где начало, а где конец, называют ",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            },
+                            {
+                                "id": "0,3,0,1",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "направленным отрезком",
+                                "format_id": "21a107f6-65f7-4591-bd87-78c562564034"
+                            },
+                            {
+                                "id": "0,3,0,2",
+                                "type": 4,
+                                "level": 1,
+                                "elements": " или ",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            },
+                            {
+                                "id": "0,3,0,3",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "вектором",
+                                "format_id": "21a107f6-65f7-4591-bd87-78c562564034"
+                            },
+                            {
+                                "id": "0,3,0,4",
+                                "type": 4,
+                                "level": 1,
+                                "elements": ". Стрелка показывает направление: из A в B. Такой вектор записывают ",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            },
+                            {
+                                "id": "0,3,0,5",
+                                "type": 55,
+                                "level": 1,
+                                "elements": [
+                                    {
+                                        "id": "0,3,0,5,0",
+                                        "type": 6,
+                                        "level": 1,
+                                        "elements": [
+                                            {
+                                                "id": "0,3,0,5,0,0",
+                                                "type": 7,
+                                                "level": 1,
+                                                "elements": [
+                                                    {
+                                                        "id": "0,3,0,5,0,0,0",
+                                                        "type": 66,
+                                                        "level": 1,
+                                                        "elements": [
+                                                            {
+                                                                "id": "0,3,0,5,0,0,0,0",
+                                                                "type": 10,
+                                                                "level": 1,
+                                                                "elements": []
+                                                            },
+                                                            {
+                                                                "id": "0,3,0,5,0,0,0,1",
+                                                                "type": 7,
+                                                                "level": 1,
+                                                                "elements": [
+                                                                    {
+                                                                        "id": "0,3,0,5,0,0,0,1,0",
+                                                                        "type": 8,
+                                                                        "level": 1,
+                                                                        "elements": "AB",
+                                                                        "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4",
+                                                                        "can_merge": true
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ],
+                                        "format_name": "Код",
+                                        "format_alignment": 0
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "0,3,0,6",
+                                "type": 4,
+                                "level": 1,
+                                "elements": " с чертой или стрелкой сверху либо одной строчной буквой со стрелкой: ",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            },
+                            {
+                                "id": "0,3,0,7",
+                                "type": 55,
+                                "level": 1,
+                                "elements": [
+                                    {
+                                        "id": "0,3,0,7,0",
+                                        "type": 6,
+                                        "level": 1,
+                                        "elements": [
+                                            {
+                                                "id": "0,3,0,7,0,0",
+                                                "type": 7,
+                                                "level": 1,
+                                                "elements": [
+                                                    {
+                                                        "id": "0,3,0,7,0,0,0",
+                                                        "type": 66,
+                                                        "level": 1,
+                                                        "elements": [
+                                                            {
+                                                                "id": "0,3,0,7,0,0,0,0",
+                                                                "type": 10,
+                                                                "level": 1,
+                                                                "elements": []
+                                                            },
+                                                            {
+                                                                "id": "0,3,0,7,0,0,0,1",
+                                                                "type": 7,
+                                                                "level": 1,
+                                                                "elements": [
+                                                                    {
+                                                                        "id": "0,3,0,7,0,0,0,1,0",
+                                                                        "type": 8,
+                                                                        "level": 1,
+                                                                        "elements": "a",
+                                                                        "format_id": "ee052624-dc3b-442c-825f-cf625b0631c7",
+                                                                        "can_merge": true
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ],
+                                        "format_name": "Код",
+                                        "format_alignment": 0
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "0,3,0,8",
+                                "type": 4,
+                                "level": 1,
+                                "elements": ".",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Основной текст"
+                    }
+                ],
+                "format_name": "Основной текст",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,4",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,4,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,4,0,0",
+                                "type": 34,
+                                "level": 1,
+                                "elements": [],
+                                "image_base64": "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DDmjz2TRokVycXHReeedp4KCAsMxnODm5qbx48frpZdeUmFhoTp27Hjafa5cuVKurq6Ki4uTJA0bNqxmhqRv376Nrs1isSg8PFwxMTHauXNng/2tVqtuuukmScdnDGw2myIjI3X//fc3+j3ROpkWDpycHFVRUWloK//1tZNT3WWFBgcq9JTXvSLCdeHQQfpxU2K94WD86BEaER9naEtKOqhln8w+++LbuVGjRmnLli0KDg7Wrl27WuSyKLRPqampysvL06BBgwy/gC0Wi3r06KGff/7Z0D80NLQmGJxw3nnn6bPPPpPNZjvj/dlstlq/vE/9NZ2SkqLi4mLFxsYa+kRERKhjx47avXu3xo4dq5SUFB09elTx8fFn90H8Kj09XcuWLdNDDz2k9evX19pus9lktVp15MgRff3117rssssaDAalpaXatGmT4uLi5Op6fGH2kCFDNGvWLK1atarR4aC6ulo2m03JycnaunWrrrzyygbHnLog0Wq1KjMzU7NmzdLTTz+tF154Qd7e3o16b7Q+poUDf7+OyjtaYGjLzz/+OqDT6f9jOJWPt5fyCwrr3e7l6SEvTw9DW1Hh0cYXamd27dql77//XpJUUFCgb775RpdddpnJVaGtOvHLePr06XVOU3ft2tXwuq7L33x8fFRZWani4uIz3t+uXbtqftmecGJNhCQVFRVJkjp06FBrXx06dKjZfuzYMUmqtQbhTM2dO1d9+vRRfHx8neHg22+/1Zw5c2S1WhUUFKSRI0c2uM9169apvLxcQ4YMqQlCHh4eioqK0rp163TnnXfKxcXltPvYvn17zedktVrVpUsXhYaGnnbMbzk4OCg0NFR33XWXJk6cqISEBF199ekXl6P1Mi0cDOjXS//9+HMVl5TK08NdkrRp205179q55su8uKRUyYfTau5jUFpWZliAaLPZtH33PnXtHFzne+DMzZw5U5L04IMP6q233tLMmTMJBzhrJ345Tpw4sVG/uk+dZj+1zcXFRZ6enme8v6ioqFoLEqdPn669e/ca6qvvfU98QZ4ILWezpuGEzZs3KzExUS+99FK9fcaOHauxY8eqsLBQn332md5880117txZ3bt3r3fMqlWrZLFY9Prrr9faZrVatXHjRg0fPvy0tQ0YMKBmweTRo0c1Z84cvfjii3rzzTfPeO1AYGCgpOOXVqLtMm1B4kVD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"
+                            }
+                        ],
+                        "format_name": "Основной текст"
+                    }
+                ],
+                "format_name": "Основной текст",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,5",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,5,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,5,0,0",
+                                "type": 55,
+                                "level": 1,
+                                "elements": [
+                                    {
+                                        "id": "0,5,0,0,0",
+                                        "type": 6,
+                                        "level": 1,
+                                        "elements": [
+                                            {
+                                                "id": "0,5,0,0,0,0",
+                                                "type": 7,
+                                                "level": 1,
+                                                "elements": [
+                                                    {
+                                                        "id": "0,5,0,0,0,0,0",
+                                                        "type": 56,
+                                                        "level": 1,
+                                                        "elements": [
+                                                            {
+                                                                "id": "0,5,0,0,0,0,0,0",
+                                                                "type": 7,
+                                                                "level": 1,
+                                                                "elements": [
+                                                                    {
+                                                                        "id": "0,5,0,0,0,0,0,0,0",
+                                                                        "type": 66,
+                                                                        "level": 1,
+                                                                        "elements": [
+                                                                            {
+                                                                                "id": "0,5,0,0,0,0,0,0,0,0",
+                                                                                "type": 10,
+                                                                                "level": 1,
+                                                                                "elements": []
+                                                                            },
+                                                                            {
+                                                                                "id": "0,5,0,0,0,0,0,0,0,1",
+                                                                                "type": 7,
+                                                                                "level": 1,
+                                                                                "elements": [
+                                                                                    {
+                                                                                        "id": "0,5,0,0,0,0,0,0,0,1,0",
+                                                                                        "type": 8,
+                                                                                        "level": 1,
+                                                                                        "elements": "a",
+                                                                                        "format_id": "72c114e0-ecf2-4f18-a510-3a5e29bd4d44",
+                                                                                        "can_merge": true
+                                                                                    }
+                                                                                ]
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "id": "0,5,0,0,0,0,0,1",
+                                                                "type": 10,
+                                                                "level": 1,
+                                                                "elements": []
+                                                            },
+                                                            {
+                                                                "id": "0,5,0,0,0,0,0,2",
+                                                                "type": 7,
+                                                                "level": 1,
+                                                                "elements": [
+                                                                    {
+                                                                        "id": "0,5,0,0,0,0,0,2,0",
+                                                                        "type": 66,
+                                                                        "level": 1,
+                                                                        "elements": [
+                                                                            {
+                                                                                "id": "0,5,0,0,0,0,0,2,0,0",
+                                                                                "type": 10,
+                                                                                "level": 1,
+                                                                                "elements": []
+                                                                            },
+                                                                            {
+                                                                                "id": "0,5,0,0,0,0,0,2,0,1",
+                                                                                "type": 7,
+                                                                                "level": 1,
+                                                                                "elements": [
+                                                                                    {
+                                                                                        "id": "0,5,0,0,0,0,0,2,0,1,0",
+                                                                                        "type": 8,
+                                                                                        "level": 1,
+                                                                                        "elements": "AB",
+                                                                                        "format_id": "72c114e0-ecf2-4f18-a510-3a5e29bd4d44",
+                                                                                        "can_merge": true
+                                                                                    }
+                                                                                ]
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ],
+                                        "format_name": "Код",
+                                        "format_alignment": 0
+                                    }
+                                ]
+                            }
+                        ],
+                        "format_name": "Основной текст"
+                    }
+                ],
+                "format_name": "Основной текст",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,6",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,6,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,6,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Читается: «вектор a равен вектору AB». Точка A — начало (точка приложения), точка B — конец. В учебных пособиях и научных статьях вектор часто обозначают жирной буквой ",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            },
+                            {
+                                "id": "0,6,0,1",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "a",
+                                "format_id": "71b8e4a0-82b1-47a6-aadf-ef21fb5b5518"
+                            },
+                            {
+                                "id": "0,6,0,2",
+                                "type": 4,
+                                "level": 1,
+                                "elements": " — так будем писать и мы в тексте.",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Основной текст"
+                    }
+                ],
+                "format_name": "Основной текст",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,7",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,7,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,7,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Чем вектор отличается от числа",
+                                "format_id": "fb2a0b22-0c9c-4a13-87dd-caa124a444db"
+                            }
+                        ],
+                        "format_name": "Заголовок 4"
+                    }
+                ],
+                "format_name": "Заголовок 4",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,8",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,8,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,8,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Скаляр отвечает на вопрос «сколько?», вектор — на два вопроса сразу: «сколько?» и «куда?». Скорость «60 км/ч» без направления — это лишь модуль скорости. Скорость «60 км/ч на север» — уже вектор.",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Основной текст"
+                    }
+                ],
+                "format_name": "Основной текст",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,9",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,9,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,9,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Длина (модуль) вектора — неотрицательное число, отвечающее на вопрос «сколько».",
+                                "format_id": "cff20efb-e41a-44ec-aa65-3eab6473c2b6"
+                            }
+                        ],
+                        "format_name": "Основной текст"
+                    }
+                ],
+                "format_name": "Основной текст",
+                "format_alignment": 0,
+                "marker": "•",
+                "marker_format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+            },
+            {
+                "id": "0,10",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,10,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,10,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Направление — луч, вдоль которого смотрит стрелка (если вектор ненулевой).",
+                                "format_id": "cff20efb-e41a-44ec-aa65-3eab6473c2b6"
+                            }
+                        ],
+                        "format_name": "Основной текст"
+                    }
+                ],
+                "format_name": "Основной текст",
+                "format_alignment": 0,
+                "marker": "•",
+                "marker_format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+            },
+            {
+                "id": "0,11",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,11,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,11,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Два вектора равны только тогда, когда совпадают обе характеристики. Вектор длины 5, смотрящий на восток, не равен вектору длины 5, смотрящему на север, — и оба не равны вектору длины 6, смотрящему на восток.",
+                                "format_id": "cff20efb-e41a-44ec-aa65-3eab6473c2b6"
+                            }
+                        ],
+                        "format_name": "Основной текст"
+                    }
+                ],
+                "format_name": "Основной текст",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,12",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,12,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,12,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Свободные векторы",
+                                "format_id": "fb2a0b22-0c9c-4a13-87dd-caa124a444db"
+                            }
+                        ],
+                        "format_name": "Заголовок 4"
+                    }
+                ],
+                "format_name": "Заголовок 4",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,13",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,13,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,13,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "В школьной и университетской традиции чаще работают со ",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            },
+                            {
+                                "id": "0,13,0,1",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "свободными",
+                                "format_id": "21a107f6-65f7-4591-bd87-78c562564034"
+                            },
+                            {
+                                "id": "0,13,0,2",
+                                "type": 4,
+                                "level": 1,
+                                "elements": " векторами: вектор не привязан к конкретной точке плоскости. Если перенести направленный отрезок параллельно самому себе, вектор не изменится — у него те же длина и направление. Поэтому все направленные отрезки, параллельные друг другу, одинаковой длины и смотрящие в одну сторону, — это один и тот же вектор.",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Основной текст"
+                    }
+                ],
+                "format_name": "Основной текст",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,14",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,14,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,14,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Именно поэтому вектор перемещения «три шага вправо и два вверх» можно нарисовать из любой точки карты — суть перемещения не изменится.",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Основной текст"
+                    }
+                ],
+                "format_name": "Основной текст",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,15",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,15,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,15,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Векторы вокруг нас",
+                                "format_id": "fb2a0b22-0c9c-4a13-87dd-caa124a444db"
+                            }
+                        ],
+                        "format_name": "Заголовок 4"
+                    }
+                ],
+                "format_name": "Заголовок 4",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,16",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,16,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,16,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Физика: сила, скорость, ускорение, напряжённость поля — векторы.",
+                                "format_id": "cff20efb-e41a-44ec-aa65-3eab6473c2b6"
+                            }
+                        ],
+                        "format_name": "Основной текст"
+                    }
+                ],
+                "format_name": "Основной текст",
+                "format_alignment": 0,
+                "marker": "•",
+                "marker_format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+            },
+            {
+                "id": "0,17",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,17,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,17,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Навигация: курс корабля — вектор; сумма течений и ветра — тоже вектор.",
+                                "format_id": "cff20efb-e41a-44ec-aa65-3eab6473c2b6"
+                            }
+                        ],
+                        "format_name": "Основной текст"
+                    }
+                ],
+                "format_name": "Основной текст",
+                "format_alignment": 0,
+                "marker": "•",
+                "marker_format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+            },
+            {
+                "id": "0,18",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,18,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,18,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Компьютерная графика: положение вершины на экране и направление света — векторы; повороты и растяжения картинки выполняются ",
+                                "format_id": "cff20efb-e41a-44ec-aa65-3eab6473c2b6"
+                            },
+                            {
+                                "id": "0,18,0,1",
+                                "type": 39,
+                                "level": 1,
+                                "elements": "матрицами",
+                                "format_id": "e2d6b7b0-4f0a-4e7d-bcd5-ccde790664c7",
+                                "url": "../Матрицы/Что такое матрица.yut"
+                            },
+                            {
+                                "id": "0,18,0,2",
+                                "type": 4,
+                                "level": 1,
+                                "elements": ".",
+                                "format_id": "cff20efb-e41a-44ec-aa65-3eab6473c2b6"
+                            }
+                        ],
+                        "format_name": "Основной текст"
+                    }
+                ],
+                "format_name": "Основной текст",
+                "format_alignment": 0,
+                "marker": "•",
+                "marker_format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+            },
+            {
+                "id": "0,19",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,19,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,19,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Экономика: движение рынка или изменение показателей — насколько сильно (длина) и в какую сторону (рост или падение) меняются цены и спрос.",
+                                "format_id": "cff20efb-e41a-44ec-aa65-3eab6473c2b6"
+                            }
+                        ],
+                        "format_name": "Основной текст"
+                    }
+                ],
+                "format_name": "Основной текст",
+                "format_alignment": 0,
+                "marker": "•",
+                "marker_format_id": "cff20efb-e41a-44ec-aa65-3eab6473c2b6"
+            },
+            {
+                "id": "0,20",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,20,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,20,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Пример:",
+                                "format_id": "262190fd-a746-41c0-b8c0-0317a6836180"
+                            }
+                        ],
+                        "format_name": "Пример"
+                    }
+                ],
+                "format_name": "Пример",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,21",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,21,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,21,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Путешественник вышел из точки A(1, 1) и пришёл в точку B(5, 3). На сколько единиц он сместился вправо и вверх? Смещение по каждой оси — «конец минус начало»: по горизонтали 5 − 1 = 4, по вертикали 3 − 1 = 2. Значит, перемещение — это «4 вправо, 2 вверх». Пара чисел (4, 2) полностью описывает это перемещение — это и есть координаты вектора. Как с их помощью заставить математику считать за нас, расскажет следующий документ.",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Основной текст"
+                    }
+                ],
+                "format_name": "Основной текст",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,22",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,22,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,22,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Скаляры и векторы: где проходит граница",
+                                "format_id": "fb2a0b22-0c9c-4a13-87dd-caa124a444db"
+                            }
+                        ],
+                        "format_name": "Заголовок 4"
+                    }
+                ],
+                "format_name": "Заголовок 4",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,23",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,23,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,23,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Не всякую величину легко отнести к скалярам или векторам. Температура, масса, стоимость — скаляры. Сила, скорость, перемещение — векторы. А температура в каждой точке комнаты? Это поле: скаляр в каждой точке. Скорость реки в каждой точке — векторное поле. Само различие подсказывает, какие операции имеют смысл: скаляры можно сравнивать «больше—меньше», векторы — нет. Вопрос «что больше: ветер (3, 4) или ветер (5, 0)?» некорректен, пока не выбрана мера сравнения — длина вектора, угол с заданным направлением или проекция на выбранную сторону света.",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Основной текст"
+                    }
+                ],
+                "format_name": "Основной текст",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,24",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,24,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,24,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Типичная ошибка начинающего — «сложить» вектор с числом или сравнить векторы по одной компоненте. Правильная привычка: сначала спросить, о какой характеристике речь. Длина — число, её сравниваем. Направление — луч, его измеряем углом. Сам вектор — цельный объект: ни то, ни другое по отдельности.",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Основной текст"
+                    }
+                ],
+                "format_name": "Основной текст",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,25",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,25,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,25,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Немного истории",
+                                "format_id": "fb2a0b22-0c9c-4a13-87dd-caa124a444db"
+                            }
+                        ],
+                        "format_name": "Заголовок 4"
+                    }
+                ],
+                "format_name": "Заголовок 4",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,26",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,26,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,26,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Слово «вектор» (от латинского vector — «несущий») ввёл в обиход Уильям Гамильтон в 1840-х годах в работах о кватернионах. Независимо и даже раньше Герман Грассман построил «учение о протяжении» — абстрактную алгебру направленных отрезков, опередившую время на полвека. Инженеры и физики (Гиббс и Хевисайд) позже «упаковали» удобную часть теории в современный векторный анализ — и сегодня это рабочий язык механики, электродинамики и компьютерной графики.",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Основной текст"
+                    }
+                ],
+                "format_name": "Основной текст",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,27",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,27,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,27,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Итак, вектор — это длина вместе с направлением. Дальше — ",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            },
+                            {
+                                "id": "0,27,0,1",
+                                "type": 39,
+                                "level": 1,
+                                "elements": "координаты вектора",
+                                "format_id": "e2d6b7b0-4f0a-4e7d-bcd5-ccde790664c7",
+                                "url": "./Координаты вектора.yut"
+                            },
+                            {
+                                "id": "0,27,0,2",
+                                "type": 4,
+                                "level": 1,
+                                "elements": ": язык чисел, который превращает геометрию в арифметику.",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Основной текст"
+                    }
+                ],
+                "format_name": "Основной текст",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,28",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,28,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,28,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "",
+                                "format_id": "25375d1d-ffd5-4bde-94e3-4b3f1fae030f"
+                            }
+                        ],
+                        "format_name": "Основной текст"
+                    }
+                ],
+                "format_name": "Основной текст",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,29",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,29,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,29,0,0",
+                                "type": 39,
+                                "level": 1,
+                                "elements": "Координаты вектора ->",
+                                "format_id": "e2d6b7b0-4f0a-4e7d-bcd5-ccde790664c7",
+                                "url": "./Координаты вектора.yut"
+                            }
+                        ],
+                        "format_name": "Основной текст"
+                    }
+                ],
+                "format_name": "Основной текст",
+                "format_alignment": 0
+            }
+        ]
+    },
+    "caret": {
+        "id": "0,0,0,0"
+    },
+    "selection": []
+}

@@ -262,6 +262,7 @@ Paragraph indices start at `0`. Exception: documents with `config.include_docume
 | 12 | VECTOR_COMPLEX | `VECTOR_COMPLEX_RESULT` (65) |
 
 - `AUTO_RESULT` carries a full inline copy of the result configs (`real_config`, `integer_config`, `rational_config`, `complex_config`, `results_order`, `result_auto_advance`) overriding the document defaults — see `references/document-format.md` in the `yutovo-doc` skill for a verbatim example.
+- **`results_order` depends on the section.** Only documents in the **Векторы** chapter (all locales) list vector result types (10–12) before symbolic ones: `[1, 2, 3, 4, 6, 10, 11, 12, 7, 8, 9]` — there vector/matrix AUTO expressions otherwise resolve to a symbolic result and never reach the vector display. Every other document keeps the standard order with vector types last: `[1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12]`. Apply the order both in `config.auto_result.results_order` and in the inline `results_order` copy of every `AUTO_RESULT` element (the inline copy wins over the document config).
 - If you only need to display a formula (without solving), use a `CODE_BLOCK` with `CODE_ROW` directly instead of `EQUATION`.
 
 ### Validation workflow
@@ -278,6 +279,15 @@ Paragraph indices start at `0`. Exception: documents with `config.include_docume
 
 - The editor saves `.yut` as gzip-compressed JSON by default.
 - Files in this repository are stored as plain JSON for git diffability. Both formats load successfully.
+
+### Embedded figures
+
+Figures are matplotlib PNGs embedded as base64 (`type: 34`). Builders: `tools/images.py` (ru figures, `v_*`/`m_*`) and `tools/trans/fig_matrices.py` (localized matrix figures `mat_<loc>_*`); the rendered PNGs are cached in `tools/img_cache/` (`tools/` is gitignored).
+
+- **Labels must not sit on the drawing.** Place every text label clear of vector lines, arrows, curves and other labels; where a label cannot avoid crossing grid lines, give it a white backing (`bbox=dict(boxstyle='square,pad=0.15', facecolor='white', edgecolor='none')` — the corpus style, `_lbl` in `tools/trans/fig_geom.py`). A label resting on its own vector line is a defect.
+- **Vector values in figures are comma-separated**, exactly as the calculator prints them: `a = (3, 2)`, never `a = (3; 2)` — in every locale. Geometric points keep the locale point notation to match the prose (`(3; 2)` in ru, `(3, 2)` in en).
+- **Matrices in figures use round brackets** like the rest of the corpus: `A = ((2, 1), (0,5, 1,5))`, not the MATLAB-style `[[2, 1], [0,5; 1,5]]`.
+- `images.img(name)` returns the cached PNG without invalidation: after editing a builder, delete the stale `tools/img_cache/<name>.png`, regenerate, then re-embed by swapping the base64 in the documents (a textual replace of the old base64 string preserves formatting; a JSON round-trip rewrites the file).
 
 ## Library Directory Structure
 

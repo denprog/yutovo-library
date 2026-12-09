@@ -1,0 +1,1438 @@
+{
+    "file_guid": "277e724c-5327-4320-a2d2-8f99da122252",
+    "config": {
+        "language": 6,
+        "use_tabs": true,
+        "tab_spaces": 4,
+        "scale": 1.0,
+        "real_result": {
+            "precision": 3,
+            "exp": 10,
+            "default_angle_measure": 0,
+            "result_angle_measure": 0,
+            "show_angle_measure": false
+        },
+        "integer_result": {
+            "result_notation": 2,
+            "default_notation": 2,
+            "show_notation": true
+        },
+        "rational_result": {
+            "fraction_form": 0
+        },
+        "complex_result": {
+            "precision": 3,
+            "exp": 10,
+            "default_angle_measure": 0,
+            "result_angle_measure": 0,
+            "show_angle_measure": false,
+            "form": 0,
+            "max_count": 10
+        },
+        "auto_result": {
+            "result_auto_advance": true,
+            "results_order": [
+                1,
+                2,
+                3,
+                4,
+                6,
+                10,
+                11,
+                12,
+                7,
+                8,
+                9
+            ],
+            "results_enabled": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+            ],
+            "real_config": {
+                "precision": 3,
+                "exp": 10,
+                "default_angle_measure": 0,
+                "result_angle_measure": 0,
+                "show_angle_measure": false
+            },
+            "integer_config": {
+                "result_notation": 2,
+                "default_notation": 2,
+                "show_notation": true
+            },
+            "rational_config": {
+                "fraction_form": 0
+            },
+            "complex_config": {
+                "precision": 3,
+                "exp": 10,
+                "default_angle_measure": 0,
+                "result_angle_measure": 0,
+                "show_angle_measure": false,
+                "form": 0,
+                "max_count": 10
+            },
+            "array_real_config": {
+                "precision": 3,
+                "exp": 10,
+                "default_angle_measure": 0,
+                "result_angle_measure": 0,
+                "show_angle_measure": true
+            },
+            "symbolic_real_config": {
+                "precision": 3,
+                "exp": 10,
+                "default_angle_measure": 0,
+                "result_angle_measure": 0,
+                "show_angle_measure": true
+            },
+            "symbolic_rational_config": {
+                "fraction_form": 0
+            },
+            "symbolic_complex_config": {
+                "precision": 3,
+                "exp": 10,
+                "default_angle_measure": 0,
+                "result_angle_measure": 0,
+                "show_angle_measure": true,
+                "form": 0,
+                "max_count": 10
+            }
+        },
+        "include_documents": []
+    },
+    "string_formats": [
+        {
+            "id": "cff20efb-e41a-44ec-aa65-3eab6473c2b6",
+            "family": "Arial",
+            "size": 14,
+            "bold": false,
+            "italic": false,
+            "underline": false,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190080,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        },
+        {
+            "id": "ee052624-dc3b-442c-825f-cf625b0631c7",
+            "family": "FreeMono",
+            "size": 14,
+            "bold": false,
+            "italic": false,
+            "underline": false,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190080,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        },
+        {
+            "id": "71b8e4a0-82b1-47a6-aadf-ef21fb5b5518",
+            "family": "Arial",
+            "size": 16,
+            "bold": true,
+            "italic": false,
+            "underline": false,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190080,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        },
+        {
+            "id": "72c114e0-ecf2-4f18-a510-3a5e29bd4d44",
+            "family": "FreeMono",
+            "size": 14,
+            "bold": false,
+            "italic": false,
+            "underline": false,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190080,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        },
+        {
+            "id": "25375d1d-ffd5-4bde-94e3-4b3f1fae030f",
+            "family": "Arial",
+            "size": 14,
+            "bold": false,
+            "italic": false,
+            "underline": false,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190080,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        },
+        {
+            "id": "21a107f6-65f7-4591-bd87-78c562564034",
+            "family": "Arial",
+            "size": 14,
+            "bold": false,
+            "italic": true,
+            "underline": false,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190080,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        },
+        {
+            "id": "0fbf9876-e27a-444d-bc03-0b6df602bce4",
+            "family": "Arial",
+            "size": 14,
+            "bold": false,
+            "italic": false,
+            "underline": false,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190080,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        },
+        {
+            "id": "fb2a0b22-0c9c-4a13-87dd-caa124a444db",
+            "family": "Arial",
+            "size": 16,
+            "bold": true,
+            "italic": false,
+            "underline": false,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190080,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        },
+        {
+            "id": "262190fd-a746-41c0-b8c0-0317a6836180",
+            "family": "Arial",
+            "size": 14,
+            "bold": false,
+            "italic": true,
+            "underline": false,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190080,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        },
+        {
+            "id": "7931aa4d-5a32-4495-bfcd-c168bcb52ded",
+            "family": "FreeMono",
+            "size": 14,
+            "bold": false,
+            "italic": false,
+            "underline": false,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190080,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        },
+        {
+            "id": "e2d6b7b0-4f0a-4e7d-bcd5-ccde790664c7",
+            "family": "Arial",
+            "size": 14,
+            "bold": false,
+            "italic": false,
+            "underline": true,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190335,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        }
+    ],
+    "paragraph_formats": [
+        {
+            "name": "Corps de texte",
+            "alignment": 0,
+            "word_wrap": 1,
+            "line_spacing": 5,
+            "indent_before": 10,
+            "indent_after": 10,
+            "indent_first_line": 0,
+            "spacing_before": 10,
+            "spacing_after": 10,
+            "default_string_format": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+        },
+        {
+            "name": "Titre 1",
+            "alignment": 0,
+            "word_wrap": 1,
+            "line_spacing": 5,
+            "indent_before": 10,
+            "indent_after": 10,
+            "indent_first_line": 0,
+            "spacing_before": 10,
+            "spacing_after": 10,
+            "default_string_format": "95dffcb1-4772-4069-be36-9fb992af4cae"
+        },
+        {
+            "name": "Titre 2",
+            "alignment": 0,
+            "word_wrap": 1,
+            "line_spacing": 5,
+            "indent_before": 10,
+            "indent_after": 10,
+            "indent_first_line": 0,
+            "spacing_before": 10,
+            "spacing_after": 10,
+            "default_string_format": "06f9c17f-7a79-44be-a700-1404ceb5b594"
+        },
+        {
+            "name": "Titre 3",
+            "alignment": 0,
+            "word_wrap": 1,
+            "line_spacing": 5,
+            "indent_before": 10,
+            "indent_after": 10,
+            "indent_first_line": 0,
+            "spacing_before": 10,
+            "spacing_after": 10,
+            "default_string_format": "51fde788-fffb-4155-a89a-a24bed69640d"
+        },
+        {
+            "name": "Titre 4",
+            "alignment": 0,
+            "word_wrap": 1,
+            "line_spacing": 5,
+            "indent_before": 10,
+            "indent_after": 10,
+            "indent_first_line": 0,
+            "spacing_before": 10,
+            "spacing_after": 10,
+            "default_string_format": "fb2a0b22-0c9c-4a13-87dd-caa124a444db"
+        },
+        {
+            "name": "Exemple",
+            "alignment": 0,
+            "word_wrap": 1,
+            "line_spacing": 5,
+            "indent_before": 10,
+            "indent_after": 10,
+            "indent_first_line": 0,
+            "spacing_before": 10,
+            "spacing_after": 10,
+            "default_string_format": "262190fd-a746-41c0-b8c0-0317a6836180"
+        },
+        {
+            "name": "Monospace",
+            "alignment": 0,
+            "word_wrap": 1,
+            "line_spacing": 5,
+            "indent_before": 10,
+            "indent_after": 10,
+            "indent_first_line": 0,
+            "spacing_before": 10,
+            "spacing_after": 10,
+            "default_string_format": "5c4f7a6a-05e4-4dae-80d5-a089fd0f4e00"
+        },
+        {
+            "name": "Code",
+            "alignment": 0,
+            "word_wrap": 0,
+            "line_spacing": 2,
+            "indent_before": 2,
+            "indent_after": 2,
+            "indent_first_line": 0,
+            "spacing_before": 2,
+            "spacing_after": 2,
+            "default_string_format": "7931aa4d-5a32-4495-bfcd-c168bcb52ded"
+        },
+        {
+            "name": "Corps de texte",
+            "alignment": 0,
+            "word_wrap": 1,
+            "line_spacing": 5,
+            "indent_before": 10,
+            "indent_after": 10,
+            "indent_first_line": 0,
+            "spacing_before": 10,
+            "spacing_after": 10,
+            "default_string_format": "cff20efb-e41a-44ec-aa65-3eab6473c2b6",
+            "marker": "•"
+        }
+    ],
+    "text": {
+        "id": "0",
+        "type": 1,
+        "elements": [
+            {
+                "id": "0,0",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,0,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,0,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Un vecteur est un objet mathématique qui possède une longueur et une direction. Les nombres qui nous sont familiers — température, masse, prix — sont entièrement décrits par une seule valeur. De telles grandeurs sont appelées ",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            },
+                            {
+                                "id": "0,0,0,1",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "scalaires",
+                                "format_id": "21a107f6-65f7-4591-bd87-78c562564034"
+                            },
+                            {
+                                "id": "0,0,0,2",
+                                "type": 4,
+                                "level": 1,
+                                "elements": ". Mais un vecteur se caractérise non seulement par sa grandeur (longueur), mais aussi par sa direction ; la même chose vaut pour la vitesse d'une voiture, pour la force qui pousse un corps, pour le déplacement d'un voyageur sur une carte. Pour de telles grandeurs, un nombre (un scalaire) ne suffit pas — il faut un vecteur.",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Corps de texte"
+                    }
+                ],
+                "format_name": "Corps de texte",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,1",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,1,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,1,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Ce guide va de la géométrie visuelle des segments dirigés jusqu'à l'indépendance linéaire et aux changements de base. Les documents contiennent des tâches interactives : calculez d'abord la réponse vous-même, puis cliquez sur « Afficher le résultat » pour vérifier. Vous pouvez modifier n'importe quel document — apportez vos propres modifications, évaluez des expressions, puis enregistrez-le. Commençons par le plus simple : qu'est-ce qu'un vecteur géométriquement ?",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Corps de texte"
+                    }
+                ],
+                "format_name": "Corps de texte",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,2",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,2,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,2,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Segment dirigé",
+                                "format_id": "fb2a0b22-0c9c-4a13-87dd-caa124a444db"
+                            }
+                        ],
+                        "format_name": "Titre 4"
+                    }
+                ],
+                "format_name": "Titre 4",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,3",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,3,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,3,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Prenons deux points dans le plan : l'origine A et l'extrémité B. Un segment dont on sait où se trouvent l'origine et l'extrémité s'appelle ",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            },
+                            {
+                                "id": "0,3,0,1",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "segment dirigé",
+                                "format_id": "21a107f6-65f7-4591-bd87-78c562564034"
+                            },
+                            {
+                                "id": "0,3,0,2",
+                                "type": 4,
+                                "level": 1,
+                                "elements": " ou ",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            },
+                            {
+                                "id": "0,3,0,3",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "vecteur",
+                                "format_id": "21a107f6-65f7-4591-bd87-78c562564034"
+                            },
+                            {
+                                "id": "0,3,0,4",
+                                "type": 4,
+                                "level": 1,
+                                "elements": ". La flèche indique la direction : de A vers B. Un tel vecteur s'écrit ",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            },
+                            {
+                                "id": "0,3,0,5",
+                                "type": 55,
+                                "level": 1,
+                                "elements": [
+                                    {
+                                        "id": "0,3,0,5,0",
+                                        "type": 6,
+                                        "level": 1,
+                                        "elements": [
+                                            {
+                                                "id": "0,3,0,5,0,0",
+                                                "type": 7,
+                                                "level": 1,
+                                                "elements": [
+                                                    {
+                                                        "id": "0,3,0,5,0,0,0",
+                                                        "type": 66,
+                                                        "level": 1,
+                                                        "elements": [
+                                                            {
+                                                                "id": "0,3,0,5,0,0,0,0",
+                                                                "type": 10,
+                                                                "level": 1,
+                                                                "elements": []
+                                                            },
+                                                            {
+                                                                "id": "0,3,0,5,0,0,0,1",
+                                                                "type": 7,
+                                                                "level": 1,
+                                                                "elements": [
+                                                                    {
+                                                                        "id": "0,3,0,5,0,0,0,1,0",
+                                                                        "type": 8,
+                                                                        "level": 1,
+                                                                        "elements": "AB",
+                                                                        "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4",
+                                                                        "can_merge": true
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ],
+                                        "format_name": "Code",
+                                        "format_alignment": 0
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "0,3,0,6",
+                                "type": 4,
+                                "level": 1,
+                                "elements": " avec une barre ou une flèche au-dessus, ou avec une seule lettre minuscule surmontée d'une flèche : ",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            },
+                            {
+                                "id": "0,3,0,7",
+                                "type": 55,
+                                "level": 1,
+                                "elements": [
+                                    {
+                                        "id": "0,3,0,7,0",
+                                        "type": 6,
+                                        "level": 1,
+                                        "elements": [
+                                            {
+                                                "id": "0,3,0,7,0,0",
+                                                "type": 7,
+                                                "level": 1,
+                                                "elements": [
+                                                    {
+                                                        "id": "0,3,0,7,0,0,0",
+                                                        "type": 66,
+                                                        "level": 1,
+                                                        "elements": [
+                                                            {
+                                                                "id": "0,3,0,7,0,0,0,0",
+                                                                "type": 10,
+                                                                "level": 1,
+                                                                "elements": []
+                                                            },
+                                                            {
+                                                                "id": "0,3,0,7,0,0,0,1",
+                                                                "type": 7,
+                                                                "level": 1,
+                                                                "elements": [
+                                                                    {
+                                                                        "id": "0,3,0,7,0,0,0,1,0",
+                                                                        "type": 8,
+                                                                        "level": 1,
+                                                                        "elements": "a",
+                                                                        "format_id": "ee052624-dc3b-442c-825f-cf625b0631c7",
+                                                                        "can_merge": true
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ],
+                                        "format_name": "Code",
+                                        "format_alignment": 0
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "0,3,0,8",
+                                "type": 4,
+                                "level": 1,
+                                "elements": ".",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Corps de texte"
+                    }
+                ],
+                "format_name": "Corps de texte",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,4",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,4,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,4,0,0",
+                                "type": 34,
+                                "level": 1,
+                                "elements": [],
+                                "image_base64": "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"
+                            }
+                        ],
+                        "format_name": "Corps de texte"
+                    }
+                ],
+                "format_name": "Corps de texte",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,5",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,5,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,5,0,0",
+                                "type": 55,
+                                "level": 1,
+                                "elements": [
+                                    {
+                                        "id": "0,5,0,0,0",
+                                        "type": 6,
+                                        "level": 1,
+                                        "elements": [
+                                            {
+                                                "id": "0,5,0,0,0,0",
+                                                "type": 7,
+                                                "level": 1,
+                                                "elements": [
+                                                    {
+                                                        "id": "0,5,0,0,0,0,0",
+                                                        "type": 56,
+                                                        "level": 1,
+                                                        "elements": [
+                                                            {
+                                                                "id": "0,5,0,0,0,0,0,0",
+                                                                "type": 7,
+                                                                "level": 1,
+                                                                "elements": [
+                                                                    {
+                                                                        "id": "0,5,0,0,0,0,0,0,0",
+                                                                        "type": 66,
+                                                                        "level": 1,
+                                                                        "elements": [
+                                                                            {
+                                                                                "id": "0,5,0,0,0,0,0,0,0,0",
+                                                                                "type": 10,
+                                                                                "level": 1,
+                                                                                "elements": []
+                                                                            },
+                                                                            {
+                                                                                "id": "0,5,0,0,0,0,0,0,0,1",
+                                                                                "type": 7,
+                                                                                "level": 1,
+                                                                                "elements": [
+                                                                                    {
+                                                                                        "id": "0,5,0,0,0,0,0,0,0,1,0",
+                                                                                        "type": 8,
+                                                                                        "level": 1,
+                                                                                        "elements": "a",
+                                                                                        "format_id": "72c114e0-ecf2-4f18-a510-3a5e29bd4d44",
+                                                                                        "can_merge": true
+                                                                                    }
+                                                                                ]
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "id": "0,5,0,0,0,0,0,1",
+                                                                "type": 10,
+                                                                "level": 1,
+                                                                "elements": []
+                                                            },
+                                                            {
+                                                                "id": "0,5,0,0,0,0,0,2",
+                                                                "type": 7,
+                                                                "level": 1,
+                                                                "elements": [
+                                                                    {
+                                                                        "id": "0,5,0,0,0,0,0,2,0",
+                                                                        "type": 66,
+                                                                        "level": 1,
+                                                                        "elements": [
+                                                                            {
+                                                                                "id": "0,5,0,0,0,0,0,2,0,0",
+                                                                                "type": 10,
+                                                                                "level": 1,
+                                                                                "elements": []
+                                                                            },
+                                                                            {
+                                                                                "id": "0,5,0,0,0,0,0,2,0,1",
+                                                                                "type": 7,
+                                                                                "level": 1,
+                                                                                "elements": [
+                                                                                    {
+                                                                                        "id": "0,5,0,0,0,0,0,2,0,1,0",
+                                                                                        "type": 8,
+                                                                                        "level": 1,
+                                                                                        "elements": "AB",
+                                                                                        "format_id": "72c114e0-ecf2-4f18-a510-3a5e29bd4d44",
+                                                                                        "can_merge": true
+                                                                                    }
+                                                                                ]
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ],
+                                        "format_name": "Code",
+                                        "format_alignment": 0
+                                    }
+                                ]
+                            }
+                        ],
+                        "format_name": "Corps de texte"
+                    }
+                ],
+                "format_name": "Corps de texte",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,6",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,6,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,6,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Cela se lit : « le vecteur a est égal au vecteur AB ». Le point A est l'origine (le point d'application), le point B est l'extrémité. Dans les manuels et les articles scientifiques, un vecteur est souvent noté par une lettre en gras ",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            },
+                            {
+                                "id": "0,6,0,1",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "a",
+                                "format_id": "71b8e4a0-82b1-47a6-aadf-ef21fb5b5518"
+                            },
+                            {
+                                "id": "0,6,0,2",
+                                "type": 4,
+                                "level": 1,
+                                "elements": " — et c'est ainsi que nous l'écrirons dans le texte.",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Corps de texte"
+                    }
+                ],
+                "format_name": "Corps de texte",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,7",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,7,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,7,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "En quoi un vecteur diffère d'un nombre",
+                                "format_id": "fb2a0b22-0c9c-4a13-87dd-caa124a444db"
+                            }
+                        ],
+                        "format_name": "Titre 4"
+                    }
+                ],
+                "format_name": "Titre 4",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,8",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,8,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,8,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Un scalaire répond à la question « combien ? » ; un vecteur répond à deux questions à la fois : « combien ? » et « vers où ? ». La vitesse « 60 km/h » sans direction n'est que le module de la vitesse. La vitesse « 60 km/h vers le nord » est déjà un vecteur.",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Corps de texte"
+                    }
+                ],
+                "format_name": "Corps de texte",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,9",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,9,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,9,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "La longueur (le module) d'un vecteur est un nombre non négatif qui répond à la question « combien ».",
+                                "format_id": "cff20efb-e41a-44ec-aa65-3eab6473c2b6"
+                            }
+                        ],
+                        "format_name": "Corps de texte"
+                    }
+                ],
+                "format_name": "Corps de texte",
+                "format_alignment": 0,
+                "marker": "•",
+                "marker_format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+            },
+            {
+                "id": "0,10",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,10,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,10,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "La direction est la demi-droite le long de laquelle la flèche pointe (si le vecteur est non nul).",
+                                "format_id": "cff20efb-e41a-44ec-aa65-3eab6473c2b6"
+                            }
+                        ],
+                        "format_name": "Corps de texte"
+                    }
+                ],
+                "format_name": "Corps de texte",
+                "format_alignment": 0,
+                "marker": "•",
+                "marker_format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+            },
+            {
+                "id": "0,11",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,11,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,11,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Deux vecteurs ne sont égaux que lorsque les deux caractéristiques coïncident. Un vecteur de longueur 5 orienté vers l'est n'est pas égal à un vecteur de longueur 5 orienté vers le nord — et aucun des deux n'est égal à un vecteur de longueur 6 orienté vers l'est.",
+                                "format_id": "cff20efb-e41a-44ec-aa65-3eab6473c2b6"
+                            }
+                        ],
+                        "format_name": "Corps de texte"
+                    }
+                ],
+                "format_name": "Corps de texte",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,12",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,12,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,12,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Vecteurs libres",
+                                "format_id": "fb2a0b22-0c9c-4a13-87dd-caa124a444db"
+                            }
+                        ],
+                        "format_name": "Titre 4"
+                    }
+                ],
+                "format_name": "Titre 4",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,13",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,13,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,13,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Dans la tradition scolaire et universitaire, on travaille le plus souvent avec ",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            },
+                            {
+                                "id": "0,13,0,1",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "libres",
+                                "format_id": "21a107f6-65f7-4591-bd87-78c562564034"
+                            },
+                            {
+                                "id": "0,13,0,2",
+                                "type": 4,
+                                "level": 1,
+                                "elements": " vecteurs : un vecteur n'est pas attaché à un point précis du plan. Si l'on déplace le segment dirigé parallèlement à lui-même, le vecteur ne change pas — il a la même longueur et la même direction. C'est pourquoi tous les segments dirigés parallèles entre eux, de même longueur et orientés dans le même sens, sont un seul et même vecteur.",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Corps de texte"
+                    }
+                ],
+                "format_name": "Corps de texte",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,14",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,14,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,14,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "C'est pourquoi le vecteur de déplacement « trois pas à droite et deux vers le haut » peut être dessiné à partir de n'importe quel point de la carte — l'essence du déplacement ne change pas.",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Corps de texte"
+                    }
+                ],
+                "format_name": "Corps de texte",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,15",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,15,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,15,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Les vecteurs autour de nous",
+                                "format_id": "fb2a0b22-0c9c-4a13-87dd-caa124a444db"
+                            }
+                        ],
+                        "format_name": "Titre 4"
+                    }
+                ],
+                "format_name": "Titre 4",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,16",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,16,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,16,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Physique : la force, la vitesse, l'accélération, l'intensité du champ — des vecteurs.",
+                                "format_id": "cff20efb-e41a-44ec-aa65-3eab6473c2b6"
+                            }
+                        ],
+                        "format_name": "Corps de texte"
+                    }
+                ],
+                "format_name": "Corps de texte",
+                "format_alignment": 0,
+                "marker": "•",
+                "marker_format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+            },
+            {
+                "id": "0,17",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,17,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,17,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Navigation : le cap d'un navire est un vecteur ; la somme des courants et du vent est aussi un vecteur.",
+                                "format_id": "cff20efb-e41a-44ec-aa65-3eab6473c2b6"
+                            }
+                        ],
+                        "format_name": "Corps de texte"
+                    }
+                ],
+                "format_name": "Corps de texte",
+                "format_alignment": 0,
+                "marker": "•",
+                "marker_format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+            },
+            {
+                "id": "0,18",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,18,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,18,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Synthèse d'images : la position d'un sommet à l'écran et la direction de la lumière sont des vecteurs ; les rotations et étirements de l'image sont effectués ",
+                                "format_id": "cff20efb-e41a-44ec-aa65-3eab6473c2b6"
+                            },
+                            {
+                                "id": "0,18,0,1",
+                                "type": 39,
+                                "level": 1,
+                                "elements": "avec des matrices",
+                                "format_id": "e2d6b7b0-4f0a-4e7d-bcd5-ccde790664c7",
+                                "url": "../Matrices/Qu'est-ce qu'une matrice.yut"
+                            },
+                            {
+                                "id": "0,18,0,2",
+                                "type": 4,
+                                "level": 1,
+                                "elements": ".",
+                                "format_id": "cff20efb-e41a-44ec-aa65-3eab6473c2b6"
+                            }
+                        ],
+                        "format_name": "Corps de texte"
+                    }
+                ],
+                "format_name": "Corps de texte",
+                "format_alignment": 0,
+                "marker": "•",
+                "marker_format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+            },
+            {
+                "id": "0,19",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,19,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,19,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Économie : le mouvement du marché ou la variation des indicateurs — avec quelle force (longueur) et dans quel sens (hausse ou baisse) les prix et la demande changent.",
+                                "format_id": "cff20efb-e41a-44ec-aa65-3eab6473c2b6"
+                            }
+                        ],
+                        "format_name": "Corps de texte"
+                    }
+                ],
+                "format_name": "Corps de texte",
+                "format_alignment": 0,
+                "marker": "•",
+                "marker_format_id": "cff20efb-e41a-44ec-aa65-3eab6473c2b6"
+            },
+            {
+                "id": "0,20",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,20,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,20,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Exemple :",
+                                "format_id": "262190fd-a746-41c0-b8c0-0317a6836180"
+                            }
+                        ],
+                        "format_name": "Exemple"
+                    }
+                ],
+                "format_name": "Exemple",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,21",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,21,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,21,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Un voyageur est parti du point A(1, 1) et est arrivé au point B(5, 3). De combien d'unités s'est-il déplacé vers la droite et vers le haut ? Le déplacement le long de chaque axe est « extrémité moins origine » : horizontalement 5 − 1 = 4, verticalement 3 − 1 = 2. Le déplacement est donc « 4 vers la droite, 2 vers le haut ». La paire de nombres (4, 2) décrit entièrement ce déplacement — ce sont les coordonnées du vecteur. Le document suivant raconte comment faire calculer par les mathématiques pour nous avec leur aide.",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Corps de texte"
+                    }
+                ],
+                "format_name": "Corps de texte",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,22",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,22,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,22,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Scalaires et vecteurs : où passe la frontière",
+                                "format_id": "fb2a0b22-0c9c-4a13-87dd-caa124a444db"
+                            }
+                        ],
+                        "format_name": "Titre 4"
+                    }
+                ],
+                "format_name": "Titre 4",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,23",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,23,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,23,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Toute grandeur ne se classe pas facilement comme scalaire ou vecteur. Température, masse, prix sont des scalaires. Force, vitesse, déplacement sont des vecteurs. Et la température en chaque point d'une pièce ? C'est un champ : un scalaire en chaque point. La vitesse d'une rivière en chaque point est un champ de vecteurs. La distinction elle-même suggère quelles opérations ont du sens : les scalaires peuvent être comparés par « plus grand—plus petit », pas les vecteurs. La question « qu'est-ce qui est plus grand : le vent (3, 4) ou le vent (5, 0) ? » est incorrecte tant qu'on n'a pas choisi une mesure de comparaison — la longueur du vecteur, l'angle avec une direction donnée ou la projection sur un point cardinal choisi.",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Corps de texte"
+                    }
+                ],
+                "format_name": "Corps de texte",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,24",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,24,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,24,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "L'erreur typique du débutant est d'« additionner » un vecteur avec un nombre ou de comparer des vecteurs selon une seule composante. La bonne habitude : demander d'abord de quelle caractéristique il s'agit. La longueur est un nombre — c'est elle que l'on compare. La direction est une demi-droite — on la mesure par un angle. Le vecteur lui-même est un objet entier : ni l'un ni l'autre séparément.",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Corps de texte"
+                    }
+                ],
+                "format_name": "Corps de texte",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,25",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,25,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,25,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Un peu d'histoire",
+                                "format_id": "fb2a0b22-0c9c-4a13-87dd-caa124a444db"
+                            }
+                        ],
+                        "format_name": "Titre 4"
+                    }
+                ],
+                "format_name": "Titre 4",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,26",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,26,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,26,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Le mot « vecteur » (du latin vector, « qui porte ») fut mis en circulation par William Hamilton dans les années 1840, dans ses travaux sur les quaternions. Indépendamment et même avant, Hermann Grassmann construisit une « théorie de l'extension » — une algèbre abstraite de segments dirigés en avance d'un demi-siècle sur son temps. Ingénieurs et physiciens (Gibbs et Heaviside) « emballèrent » ensuite la partie commode de la théorie dans l'analyse vectorielle moderne — aujourd'hui c'est la langue de travail de la mécanique, de l'électrodynamique et de la synthèse d'images.",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Corps de texte"
+                    }
+                ],
+                "format_name": "Corps de texte",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,27",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,27,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,27,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Ainsi, un vecteur est une longueur avec une direction. Ensuite — ",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            },
+                            {
+                                "id": "0,27,0,1",
+                                "type": 39,
+                                "level": 1,
+                                "elements": "les coordonnées du vecteur",
+                                "format_id": "e2d6b7b0-4f0a-4e7d-bcd5-ccde790664c7",
+                                "url": "./Coordonnées d'un vecteur.yut"
+                            },
+                            {
+                                "id": "0,27,0,2",
+                                "type": 4,
+                                "level": 1,
+                                "elements": " : le langage des nombres qui transforme la géométrie en arithmétique.",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Corps de texte"
+                    }
+                ],
+                "format_name": "Corps de texte",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,28",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,28,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,28,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "",
+                                "format_id": "25375d1d-ffd5-4bde-94e3-4b3f1fae030f"
+                            }
+                        ],
+                        "format_name": "Corps de texte"
+                    }
+                ],
+                "format_name": "Corps de texte",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,29",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,29,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,29,0,0",
+                                "type": 39,
+                                "level": 1,
+                                "elements": "Coordonnées d'un vecteur ->",
+                                "format_id": "e2d6b7b0-4f0a-4e7d-bcd5-ccde790664c7",
+                                "url": "./Coordonnées d'un vecteur.yut"
+                            }
+                        ],
+                        "format_name": "Corps de texte"
+                    }
+                ],
+                "format_name": "Corps de texte",
+                "format_alignment": 0
+            }
+        ]
+    },
+    "caret": {
+        "id": "0,0,0,0"
+    },
+    "selection": []
+}

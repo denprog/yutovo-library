@@ -159,10 +159,21 @@ The editor has a fixed notation set. Documents must not invent alternatives:
   produce irrational **real** vectors — `result_type` 11
   (`VECTOR_RATIONAL`) then fails with «Некорректная операция» (verified
   30 Nov 2026); use 10 (`VECTOR_REAL`) or 5 (`AUTO`), reserve 11 for
-  exactly rational results. Prose
+  exactly rational results. **`results_order` (auto-result pick order) is
+  section-dependent**: only Векторы-chapter documents (all locales) list
+  vector types (10–12) before symbolic (7–9) —
+  `[1, 2, 3, 4, 6, 10, 11, 12, 7, 8, 9]`, otherwise vector/matrix AUTO
+  expressions resolve to a symbolic result; every other document keeps
+  vector types last — `[1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12]`. The order
+  applies in `config.auto_result` and in
+  every inline `AUTO_RESULT` copy alike. Prose
   follows the same spelling: «вектор (3, 4)», «матрица ((1, 2), (3, 4))»;
   the semicolon form `(a₁; a₂)` is geometric coordinate notation, not
-  calculator input.
+  calculator input. When a vector is output to a string, its values are
+  enumerated comma-separated as well: `Vector::ToString()` /
+  `Vector::ToStdString()` (`yutovo-calculator/src/vector.h`) produce
+  `(3,4,5)` — round brackets around, a comma between the values, never a
+  semicolon.
 - **Formulas are native end-to-end.** Inside code blocks every bracket,
   comma, `+`, `-`, multiplication, assignment and comparison is an element;
   `CODE_STRING`s carry **only identifiers and numbers** (a call is `["if",
@@ -324,6 +335,13 @@ Translation Rules in `AGENTS.md`:
   the corpus colors/grid; translated labels are longer than the Russian ones, so
   place them where they cannot cross axes, curves or other labels (figure
   titles go above the axes frame, equation labels on a white backing).
+  Notation inside figures follows the calculator: vector values are always
+  comma-separated (`a = (3, 2)`, never `(3; 2)` — every locale); points keep
+  the locale notation (`(3; 2)` ru, `(3, 2)` en); matrices in round brackets
+  `((2, 1), (0,5, 1,5))`. Figure builders live in `tools/images.py` /
+  `tools/trans/fig_matrices.py` with the PNG cache in `tools/img_cache/`;
+  `img(name)` does not invalidate the cache — delete the stale PNG before
+  regenerating, then swap the base64 in documents.
 - Locale-independent identifiers: `pi`/`π`, `e`, `∞` (never `infinity`),
   `nan`, and the currency symbols `₽ $ € ¥ ₹ R$` — valid units in every
   locale (ru additionally `Р`, `коп`, `доллар`, `цент`; non-ru `kop`,

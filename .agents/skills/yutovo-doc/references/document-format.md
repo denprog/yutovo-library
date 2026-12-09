@@ -342,7 +342,10 @@ either way.
 above) — copy it from a similar equation and adjust. Optional extras seen in
 calculators: `unit: "(мин)"` on individual result configs, and `with_angle_measure`
 on symbolic complex configs. `results_order` may be a subset of the document
-default (e.g. `[1,2,3,4,6]` to stop auto-advance at arrays).
+default (e.g. `[1,2,3,4,6]` to stop auto-advance at arrays). The full order
+is section-dependent: only Векторы-chapter documents (all locales) put vector
+types (10–12) before symbolic (7–9) — `[1,2,3,4,6,10,11,12,7,8,9]`; every
+other document keeps vector types last — `[1,2,3,4,6,7,8,9,10,11,12]`.
 
 Choose vector result types by the actual value: `normalize`, norms and most
 vector arithmetic produce irrational **real** vectors, for which
@@ -521,6 +524,11 @@ vector using round brackets»). Square brackets are no longer vector syntax.
   `Array<Real>` parser still reads `[a, b, c]`, result type 6/`ARRAY_REAL`,
   see `Справка/Вычисления/Массивы.yut`). Do not use them for vectors or
   matrices anywhere — formulas, display blocks or prose.
+- **Vector → string output is comma-separated.** When a vector is output
+  to a string, its values are enumerated through commas:
+  `Vector::ToString()` / `Vector::ToStdString()`
+  (`yutovo-calculator/src/vector.h`) produce `(3,4,5)` — round brackets
+  around, a comma between the values, never a semicolon.
 - Prose mentions of calculator syntax follow the same spelling: «вектор
   (3, 4)», «матрица ((1, 2), (3, 4))» — with round brackets and commas;
   the semicolon form `(a₁; a₂)` stays for geometric coordinate notation.

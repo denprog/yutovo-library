@@ -1,0 +1,1438 @@
+{
+    "file_guid": "b4d3e29d-f866-4d9d-a2d5-ca191dda221a",
+    "config": {
+        "language": 5,
+        "use_tabs": true,
+        "tab_spaces": 4,
+        "scale": 1.0,
+        "real_result": {
+            "precision": 3,
+            "exp": 10,
+            "default_angle_measure": 0,
+            "result_angle_measure": 0,
+            "show_angle_measure": false
+        },
+        "integer_result": {
+            "result_notation": 2,
+            "default_notation": 2,
+            "show_notation": true
+        },
+        "rational_result": {
+            "fraction_form": 0
+        },
+        "complex_result": {
+            "precision": 3,
+            "exp": 10,
+            "default_angle_measure": 0,
+            "result_angle_measure": 0,
+            "show_angle_measure": false,
+            "form": 0,
+            "max_count": 10
+        },
+        "auto_result": {
+            "result_auto_advance": true,
+            "results_order": [
+                1,
+                2,
+                3,
+                4,
+                6,
+                10,
+                11,
+                12,
+                7,
+                8,
+                9
+            ],
+            "results_enabled": [
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true,
+                true
+            ],
+            "real_config": {
+                "precision": 3,
+                "exp": 10,
+                "default_angle_measure": 0,
+                "result_angle_measure": 0,
+                "show_angle_measure": false
+            },
+            "integer_config": {
+                "result_notation": 2,
+                "default_notation": 2,
+                "show_notation": true
+            },
+            "rational_config": {
+                "fraction_form": 0
+            },
+            "complex_config": {
+                "precision": 3,
+                "exp": 10,
+                "default_angle_measure": 0,
+                "result_angle_measure": 0,
+                "show_angle_measure": false,
+                "form": 0,
+                "max_count": 10
+            },
+            "array_real_config": {
+                "precision": 3,
+                "exp": 10,
+                "default_angle_measure": 0,
+                "result_angle_measure": 0,
+                "show_angle_measure": true
+            },
+            "symbolic_real_config": {
+                "precision": 3,
+                "exp": 10,
+                "default_angle_measure": 0,
+                "result_angle_measure": 0,
+                "show_angle_measure": true
+            },
+            "symbolic_rational_config": {
+                "fraction_form": 0
+            },
+            "symbolic_complex_config": {
+                "precision": 3,
+                "exp": 10,
+                "default_angle_measure": 0,
+                "result_angle_measure": 0,
+                "show_angle_measure": true,
+                "form": 0,
+                "max_count": 10
+            }
+        },
+        "include_documents": []
+    },
+    "string_formats": [
+        {
+            "id": "cff20efb-e41a-44ec-aa65-3eab6473c2b6",
+            "family": "Arial",
+            "size": 14,
+            "bold": false,
+            "italic": false,
+            "underline": false,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190080,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        },
+        {
+            "id": "ee052624-dc3b-442c-825f-cf625b0631c7",
+            "family": "FreeMono",
+            "size": 14,
+            "bold": false,
+            "italic": false,
+            "underline": false,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190080,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        },
+        {
+            "id": "71b8e4a0-82b1-47a6-aadf-ef21fb5b5518",
+            "family": "Arial",
+            "size": 16,
+            "bold": true,
+            "italic": false,
+            "underline": false,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190080,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        },
+        {
+            "id": "72c114e0-ecf2-4f18-a510-3a5e29bd4d44",
+            "family": "FreeMono",
+            "size": 14,
+            "bold": false,
+            "italic": false,
+            "underline": false,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190080,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        },
+        {
+            "id": "25375d1d-ffd5-4bde-94e3-4b3f1fae030f",
+            "family": "Arial",
+            "size": 14,
+            "bold": false,
+            "italic": false,
+            "underline": false,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190080,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        },
+        {
+            "id": "21a107f6-65f7-4591-bd87-78c562564034",
+            "family": "Arial",
+            "size": 14,
+            "bold": false,
+            "italic": true,
+            "underline": false,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190080,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        },
+        {
+            "id": "0fbf9876-e27a-444d-bc03-0b6df602bce4",
+            "family": "Arial",
+            "size": 14,
+            "bold": false,
+            "italic": false,
+            "underline": false,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190080,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        },
+        {
+            "id": "fb2a0b22-0c9c-4a13-87dd-caa124a444db",
+            "family": "Arial",
+            "size": 16,
+            "bold": true,
+            "italic": false,
+            "underline": false,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190080,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        },
+        {
+            "id": "262190fd-a746-41c0-b8c0-0317a6836180",
+            "family": "Arial",
+            "size": 14,
+            "bold": false,
+            "italic": true,
+            "underline": false,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190080,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        },
+        {
+            "id": "7931aa4d-5a32-4495-bfcd-c168bcb52ded",
+            "family": "FreeMono",
+            "size": 14,
+            "bold": false,
+            "italic": false,
+            "underline": false,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190080,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        },
+        {
+            "id": "e2d6b7b0-4f0a-4e7d-bcd5-ccde790664c7",
+            "family": "Arial",
+            "size": 14,
+            "bold": false,
+            "italic": false,
+            "underline": true,
+            "strikethrough": false,
+            "subscript": false,
+            "superscript": false,
+            "text_color": 4278190335,
+            "text_bg_color": 4294967295,
+            "text_bg_selection_color": 4278190335
+        }
+    ],
+    "paragraph_formats": [
+        {
+            "name": "Standardtext",
+            "alignment": 0,
+            "word_wrap": 1,
+            "line_spacing": 5,
+            "indent_before": 10,
+            "indent_after": 10,
+            "indent_first_line": 0,
+            "spacing_before": 10,
+            "spacing_after": 10,
+            "default_string_format": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+        },
+        {
+            "name": "Überschrift 1",
+            "alignment": 0,
+            "word_wrap": 1,
+            "line_spacing": 5,
+            "indent_before": 10,
+            "indent_after": 10,
+            "indent_first_line": 0,
+            "spacing_before": 10,
+            "spacing_after": 10,
+            "default_string_format": "95dffcb1-4772-4069-be36-9fb992af4cae"
+        },
+        {
+            "name": "Überschrift 2",
+            "alignment": 0,
+            "word_wrap": 1,
+            "line_spacing": 5,
+            "indent_before": 10,
+            "indent_after": 10,
+            "indent_first_line": 0,
+            "spacing_before": 10,
+            "spacing_after": 10,
+            "default_string_format": "06f9c17f-7a79-44be-a700-1404ceb5b594"
+        },
+        {
+            "name": "Überschrift 3",
+            "alignment": 0,
+            "word_wrap": 1,
+            "line_spacing": 5,
+            "indent_before": 10,
+            "indent_after": 10,
+            "indent_first_line": 0,
+            "spacing_before": 10,
+            "spacing_after": 10,
+            "default_string_format": "51fde788-fffb-4155-a89a-a24bed69640d"
+        },
+        {
+            "name": "Überschrift 4",
+            "alignment": 0,
+            "word_wrap": 1,
+            "line_spacing": 5,
+            "indent_before": 10,
+            "indent_after": 10,
+            "indent_first_line": 0,
+            "spacing_before": 10,
+            "spacing_after": 10,
+            "default_string_format": "fb2a0b22-0c9c-4a13-87dd-caa124a444db"
+        },
+        {
+            "name": "Beispiel",
+            "alignment": 0,
+            "word_wrap": 1,
+            "line_spacing": 5,
+            "indent_before": 10,
+            "indent_after": 10,
+            "indent_first_line": 0,
+            "spacing_before": 10,
+            "spacing_after": 10,
+            "default_string_format": "262190fd-a746-41c0-b8c0-0317a6836180"
+        },
+        {
+            "name": "Monospace",
+            "alignment": 0,
+            "word_wrap": 1,
+            "line_spacing": 5,
+            "indent_before": 10,
+            "indent_after": 10,
+            "indent_first_line": 0,
+            "spacing_before": 10,
+            "spacing_after": 10,
+            "default_string_format": "5c4f7a6a-05e4-4dae-80d5-a089fd0f4e00"
+        },
+        {
+            "name": "Code",
+            "alignment": 0,
+            "word_wrap": 0,
+            "line_spacing": 2,
+            "indent_before": 2,
+            "indent_after": 2,
+            "indent_first_line": 0,
+            "spacing_before": 2,
+            "spacing_after": 2,
+            "default_string_format": "7931aa4d-5a32-4495-bfcd-c168bcb52ded"
+        },
+        {
+            "name": "Standardtext",
+            "alignment": 0,
+            "word_wrap": 1,
+            "line_spacing": 5,
+            "indent_before": 10,
+            "indent_after": 10,
+            "indent_first_line": 0,
+            "spacing_before": 10,
+            "spacing_after": 10,
+            "default_string_format": "cff20efb-e41a-44ec-aa65-3eab6473c2b6",
+            "marker": "•"
+        }
+    ],
+    "text": {
+        "id": "0",
+        "type": 1,
+        "elements": [
+            {
+                "id": "0,0",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,0,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,0,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Ein Vektor ist ein mathematisches Objekt mit Länge und Richtung. Vertraute Zahlen — Temperatur, Masse, Preis — werden durch einen einzigen Wert vollständig beschrieben. Solche Größen nennt man ",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            },
+                            {
+                                "id": "0,0,0,1",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Skalare",
+                                "format_id": "21a107f6-65f7-4591-bd87-78c562564034"
+                            },
+                            {
+                                "id": "0,0,0,2",
+                                "type": 4,
+                                "level": 1,
+                                "elements": ". Aber ein Vektor ist nicht nur durch seine Größe (Länge) charakterisiert, sondern auch durch seine Richtung; dasselbe gilt für die Geschwindigkeit eines Autos, für eine Kraft, die einen Körper schiebt, für die Verschiebung eines Reisenden auf der Karte. Für solche Größen reicht eine Zahl (ein Skalar) nicht — man braucht einen Vektor.",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Standardtext"
+                    }
+                ],
+                "format_name": "Standardtext",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,1",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,1,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,1,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Dieser Leitfaden führt von der anschaulichen Geometrie gerichteter Strecken bis zur linearen Unabhängigkeit und zu Basiswechseln. Die Dokumente enthalten interaktive Aufgaben: Berechnen Sie zuerst die Antwort selbst und klicken Sie dann auf \"Ergebnis anzeigen\", um zu vergleichen. Sie können jedes Dokument bearbeiten — nehmen Sie eigene Änderungen vor, berechnen Sie Ausdrücke und speichern Sie anschließend. Beginnen wir mit dem Einfachsten: Was ist ein Vektor geometrisch?",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Standardtext"
+                    }
+                ],
+                "format_name": "Standardtext",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,2",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,2,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,2,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Gerichtete Strecke",
+                                "format_id": "fb2a0b22-0c9c-4a13-87dd-caa124a444db"
+                            }
+                        ],
+                        "format_name": "Überschrift 4"
+                    }
+                ],
+                "format_name": "Überschrift 4",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,3",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,3,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,3,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Nehmen wir zwei Punkte in der Ebene: den Anfangspunkt A und den Endpunkt B. Eine Strecke, bei der bekannt ist, wo der Anfang und wo das Ende liegt, nennt man ",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            },
+                            {
+                                "id": "0,3,0,1",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "eine gerichtete Strecke",
+                                "format_id": "21a107f6-65f7-4591-bd87-78c562564034"
+                            },
+                            {
+                                "id": "0,3,0,2",
+                                "type": 4,
+                                "level": 1,
+                                "elements": " oder ",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            },
+                            {
+                                "id": "0,3,0,3",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Vektor",
+                                "format_id": "21a107f6-65f7-4591-bd87-78c562564034"
+                            },
+                            {
+                                "id": "0,3,0,4",
+                                "type": 4,
+                                "level": 1,
+                                "elements": ". Der Pfeil zeigt die Richtung: von A nach B. Geschrieben wird ein solcher Vektor ",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            },
+                            {
+                                "id": "0,3,0,5",
+                                "type": 55,
+                                "level": 1,
+                                "elements": [
+                                    {
+                                        "id": "0,3,0,5,0",
+                                        "type": 6,
+                                        "level": 1,
+                                        "elements": [
+                                            {
+                                                "id": "0,3,0,5,0,0",
+                                                "type": 7,
+                                                "level": 1,
+                                                "elements": [
+                                                    {
+                                                        "id": "0,3,0,5,0,0,0",
+                                                        "type": 66,
+                                                        "level": 1,
+                                                        "elements": [
+                                                            {
+                                                                "id": "0,3,0,5,0,0,0,0",
+                                                                "type": 10,
+                                                                "level": 1,
+                                                                "elements": []
+                                                            },
+                                                            {
+                                                                "id": "0,3,0,5,0,0,0,1",
+                                                                "type": 7,
+                                                                "level": 1,
+                                                                "elements": [
+                                                                    {
+                                                                        "id": "0,3,0,5,0,0,0,1,0",
+                                                                        "type": 8,
+                                                                        "level": 1,
+                                                                        "elements": "AB",
+                                                                        "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4",
+                                                                        "can_merge": true
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ],
+                                        "format_name": "Code",
+                                        "format_alignment": 0
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "0,3,0,6",
+                                "type": 4,
+                                "level": 1,
+                                "elements": " mit einem Strich oder Pfeil darüber oder als einzelner Kleinbuchstabe mit Pfeil: ",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            },
+                            {
+                                "id": "0,3,0,7",
+                                "type": 55,
+                                "level": 1,
+                                "elements": [
+                                    {
+                                        "id": "0,3,0,7,0",
+                                        "type": 6,
+                                        "level": 1,
+                                        "elements": [
+                                            {
+                                                "id": "0,3,0,7,0,0",
+                                                "type": 7,
+                                                "level": 1,
+                                                "elements": [
+                                                    {
+                                                        "id": "0,3,0,7,0,0,0",
+                                                        "type": 66,
+                                                        "level": 1,
+                                                        "elements": [
+                                                            {
+                                                                "id": "0,3,0,7,0,0,0,0",
+                                                                "type": 10,
+                                                                "level": 1,
+                                                                "elements": []
+                                                            },
+                                                            {
+                                                                "id": "0,3,0,7,0,0,0,1",
+                                                                "type": 7,
+                                                                "level": 1,
+                                                                "elements": [
+                                                                    {
+                                                                        "id": "0,3,0,7,0,0,0,1,0",
+                                                                        "type": 8,
+                                                                        "level": 1,
+                                                                        "elements": "a",
+                                                                        "format_id": "ee052624-dc3b-442c-825f-cf625b0631c7",
+                                                                        "can_merge": true
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ],
+                                        "format_name": "Code",
+                                        "format_alignment": 0
+                                    }
+                                ]
+                            },
+                            {
+                                "id": "0,3,0,8",
+                                "type": 4,
+                                "level": 1,
+                                "elements": ".",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Standardtext"
+                    }
+                ],
+                "format_name": "Standardtext",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,4",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,4,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,4,0,0",
+                                "type": 34,
+                                "level": 1,
+                                "elements": [],
+                                "image_base64": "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"
+                            }
+                        ],
+                        "format_name": "Standardtext"
+                    }
+                ],
+                "format_name": "Standardtext",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,5",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,5,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,5,0,0",
+                                "type": 55,
+                                "level": 1,
+                                "elements": [
+                                    {
+                                        "id": "0,5,0,0,0",
+                                        "type": 6,
+                                        "level": 1,
+                                        "elements": [
+                                            {
+                                                "id": "0,5,0,0,0,0",
+                                                "type": 7,
+                                                "level": 1,
+                                                "elements": [
+                                                    {
+                                                        "id": "0,5,0,0,0,0,0",
+                                                        "type": 56,
+                                                        "level": 1,
+                                                        "elements": [
+                                                            {
+                                                                "id": "0,5,0,0,0,0,0,0",
+                                                                "type": 7,
+                                                                "level": 1,
+                                                                "elements": [
+                                                                    {
+                                                                        "id": "0,5,0,0,0,0,0,0,0",
+                                                                        "type": 66,
+                                                                        "level": 1,
+                                                                        "elements": [
+                                                                            {
+                                                                                "id": "0,5,0,0,0,0,0,0,0,0",
+                                                                                "type": 10,
+                                                                                "level": 1,
+                                                                                "elements": []
+                                                                            },
+                                                                            {
+                                                                                "id": "0,5,0,0,0,0,0,0,0,1",
+                                                                                "type": 7,
+                                                                                "level": 1,
+                                                                                "elements": [
+                                                                                    {
+                                                                                        "id": "0,5,0,0,0,0,0,0,0,1,0",
+                                                                                        "type": 8,
+                                                                                        "level": 1,
+                                                                                        "elements": "a",
+                                                                                        "format_id": "72c114e0-ecf2-4f18-a510-3a5e29bd4d44",
+                                                                                        "can_merge": true
+                                                                                    }
+                                                                                ]
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            },
+                                                            {
+                                                                "id": "0,5,0,0,0,0,0,1",
+                                                                "type": 10,
+                                                                "level": 1,
+                                                                "elements": []
+                                                            },
+                                                            {
+                                                                "id": "0,5,0,0,0,0,0,2",
+                                                                "type": 7,
+                                                                "level": 1,
+                                                                "elements": [
+                                                                    {
+                                                                        "id": "0,5,0,0,0,0,0,2,0",
+                                                                        "type": 66,
+                                                                        "level": 1,
+                                                                        "elements": [
+                                                                            {
+                                                                                "id": "0,5,0,0,0,0,0,2,0,0",
+                                                                                "type": 10,
+                                                                                "level": 1,
+                                                                                "elements": []
+                                                                            },
+                                                                            {
+                                                                                "id": "0,5,0,0,0,0,0,2,0,1",
+                                                                                "type": 7,
+                                                                                "level": 1,
+                                                                                "elements": [
+                                                                                    {
+                                                                                        "id": "0,5,0,0,0,0,0,2,0,1,0",
+                                                                                        "type": 8,
+                                                                                        "level": 1,
+                                                                                        "elements": "AB",
+                                                                                        "format_id": "72c114e0-ecf2-4f18-a510-3a5e29bd4d44",
+                                                                                        "can_merge": true
+                                                                                    }
+                                                                                ]
+                                                                            }
+                                                                        ]
+                                                                    }
+                                                                ]
+                                                            }
+                                                        ]
+                                                    }
+                                                ]
+                                            }
+                                        ],
+                                        "format_name": "Code",
+                                        "format_alignment": 0
+                                    }
+                                ]
+                            }
+                        ],
+                        "format_name": "Standardtext"
+                    }
+                ],
+                "format_name": "Standardtext",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,6",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,6,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,6,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Gelesen: \"Vektor a ist gleich Vektor AB\". Der Punkt A ist der Anfang (der Angriffspunkt), der Punkt B ist das Ende. In Lehrbüchern und wissenschaftlichen Artikeln wird ein Vektor oft durch einen fetten Buchstaben ",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            },
+                            {
+                                "id": "0,6,0,1",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "a",
+                                "format_id": "71b8e4a0-82b1-47a6-aadf-ef21fb5b5518"
+                            },
+                            {
+                                "id": "0,6,0,2",
+                                "type": 4,
+                                "level": 1,
+                                "elements": " bezeichnet — so schreiben wir es auch in diesem Text.",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Standardtext"
+                    }
+                ],
+                "format_name": "Standardtext",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,7",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,7,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,7,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Worin sich ein Vektor von einer Zahl unterscheidet",
+                                "format_id": "fb2a0b22-0c9c-4a13-87dd-caa124a444db"
+                            }
+                        ],
+                        "format_name": "Überschrift 4"
+                    }
+                ],
+                "format_name": "Überschrift 4",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,8",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,8,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,8,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Ein Skalar beantwortet die Frage \"wie viel?\"; ein Vektor beantwortet zwei Fragen auf einmal: \"wie viel?\" und \"wohin?\". Die Geschwindigkeit \"60 km/h\" ohne Richtung ist nur der Betrag der Geschwindigkeit. Die Geschwindigkeit \"60 km/h nach Norden\" ist bereits ein Vektor.",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Standardtext"
+                    }
+                ],
+                "format_name": "Standardtext",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,9",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,9,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,9,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Die Länge (der Betrag) eines Vektors ist eine nichtnegative Zahl, die die Frage \"wie viel\" beantwortet.",
+                                "format_id": "cff20efb-e41a-44ec-aa65-3eab6473c2b6"
+                            }
+                        ],
+                        "format_name": "Standardtext"
+                    }
+                ],
+                "format_name": "Standardtext",
+                "format_alignment": 0,
+                "marker": "•",
+                "marker_format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+            },
+            {
+                "id": "0,10",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,10,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,10,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Die Richtung ist der Strahl, entlang dessen der Pfeil zeigt (wenn der Vektor nicht der Nullvektor ist).",
+                                "format_id": "cff20efb-e41a-44ec-aa65-3eab6473c2b6"
+                            }
+                        ],
+                        "format_name": "Standardtext"
+                    }
+                ],
+                "format_name": "Standardtext",
+                "format_alignment": 0,
+                "marker": "•",
+                "marker_format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+            },
+            {
+                "id": "0,11",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,11,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,11,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Zwei Vektoren sind genau dann gleich, wenn beide Merkmale übereinstimmen. Ein Vektor der Länge 5, der nach Osten zeigt, ist nicht gleich einem Vektor der Länge 5, der nach Norden zeigt — und beide sind nicht gleich einem Vektor der Länge 6, der nach Osten zeigt.",
+                                "format_id": "cff20efb-e41a-44ec-aa65-3eab6473c2b6"
+                            }
+                        ],
+                        "format_name": "Standardtext"
+                    }
+                ],
+                "format_name": "Standardtext",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,12",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,12,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,12,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Freie Vektoren",
+                                "format_id": "fb2a0b22-0c9c-4a13-87dd-caa124a444db"
+                            }
+                        ],
+                        "format_name": "Überschrift 4"
+                    }
+                ],
+                "format_name": "Überschrift 4",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,13",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,13,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,13,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "In der Schul- und Universitätstradition arbeitet man meist mit ",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            },
+                            {
+                                "id": "0,13,0,1",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "freien",
+                                "format_id": "21a107f6-65f7-4591-bd87-78c562564034"
+                            },
+                            {
+                                "id": "0,13,0,2",
+                                "type": 4,
+                                "level": 1,
+                                "elements": " Vektoren: Ein Vektor ist nicht an einen bestimmten Punkt der Ebene gebunden. Wird die gerichtete Strecke parallel zu sich selbst verschoben, ändert sich der Vektor nicht — er hat dieselbe Länge und Richtung. Daher sind alle gerichteten Strecken, die zueinander parallel sind, gleich lang und in dieselbe Richtung weisen, ein und derselbe Vektor.",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Standardtext"
+                    }
+                ],
+                "format_name": "Standardtext",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,14",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,14,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,14,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Genau deshalb lässt sich der Verschiebungsvektor \"drei Schritte nach rechts und zwei nach oben\" von jedem Punkt der Karte aus zeichnen — das Wesen der Verschiebung ändert sich nicht.",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Standardtext"
+                    }
+                ],
+                "format_name": "Standardtext",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,15",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,15,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,15,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Vektoren um uns herum",
+                                "format_id": "fb2a0b22-0c9c-4a13-87dd-caa124a444db"
+                            }
+                        ],
+                        "format_name": "Überschrift 4"
+                    }
+                ],
+                "format_name": "Überschrift 4",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,16",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,16,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,16,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Physik: Kraft, Geschwindigkeit, Beschleunigung, Feldstärke — Vektoren.",
+                                "format_id": "cff20efb-e41a-44ec-aa65-3eab6473c2b6"
+                            }
+                        ],
+                        "format_name": "Standardtext"
+                    }
+                ],
+                "format_name": "Standardtext",
+                "format_alignment": 0,
+                "marker": "•",
+                "marker_format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+            },
+            {
+                "id": "0,17",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,17,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,17,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Navigation: der Kurs eines Schiffs ist ein Vektor; die Summe von Strömungen und Wind ist ebenfalls ein Vektor.",
+                                "format_id": "cff20efb-e41a-44ec-aa65-3eab6473c2b6"
+                            }
+                        ],
+                        "format_name": "Standardtext"
+                    }
+                ],
+                "format_name": "Standardtext",
+                "format_alignment": 0,
+                "marker": "•",
+                "marker_format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+            },
+            {
+                "id": "0,18",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,18,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,18,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Computergrafik: die Position eines Eckpunkts auf dem Bildschirm und die Lichtrichtung sind Vektoren; Drehungen und Streckungen des Bildes werden ",
+                                "format_id": "cff20efb-e41a-44ec-aa65-3eab6473c2b6"
+                            },
+                            {
+                                "id": "0,18,0,1",
+                                "type": 39,
+                                "level": 1,
+                                "elements": "mit Matrizen",
+                                "format_id": "e2d6b7b0-4f0a-4e7d-bcd5-ccde790664c7",
+                                "url": "../Matrizen/Was ist eine Matrix.yut"
+                            },
+                            {
+                                "id": "0,18,0,2",
+                                "type": 4,
+                                "level": 1,
+                                "elements": ".",
+                                "format_id": "cff20efb-e41a-44ec-aa65-3eab6473c2b6"
+                            }
+                        ],
+                        "format_name": "Standardtext"
+                    }
+                ],
+                "format_name": "Standardtext",
+                "format_alignment": 0,
+                "marker": "•",
+                "marker_format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+            },
+            {
+                "id": "0,19",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,19,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,19,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Ökonomie: die Marktbewegung oder die Änderung von Kennzahlen — wie stark (Länge) und in welche Richtung (Steigen oder Fallen) sich Preise und Nachfrage ändern.",
+                                "format_id": "cff20efb-e41a-44ec-aa65-3eab6473c2b6"
+                            }
+                        ],
+                        "format_name": "Standardtext"
+                    }
+                ],
+                "format_name": "Standardtext",
+                "format_alignment": 0,
+                "marker": "•",
+                "marker_format_id": "cff20efb-e41a-44ec-aa65-3eab6473c2b6"
+            },
+            {
+                "id": "0,20",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,20,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,20,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Beispiel:",
+                                "format_id": "262190fd-a746-41c0-b8c0-0317a6836180"
+                            }
+                        ],
+                        "format_name": "Beispiel"
+                    }
+                ],
+                "format_name": "Beispiel",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,21",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,21,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,21,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Ein Reisender verließ den Punkt A(1, 1) und kam zum Punkt B(5, 3). Um wie viele Einheiten hat er sich nach rechts und nach oben bewegt? Die Verschiebung entlang jeder Achse ist \"Ende minus Anfang\": horizontal 5 − 1 = 4, vertikal 3 − 1 = 2. Die Verschiebung ist also \"4 nach rechts, 2 nach oben\". Das Zahlenpaar (4, 2) beschreibt diese Verschiebung vollständig — das sind die Koordinaten des Vektors. Das nächste Dokument erzählt, wie man mit ihrer Hilfe die Mathematik für uns rechnen lässt.",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Standardtext"
+                    }
+                ],
+                "format_name": "Standardtext",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,22",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,22,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,22,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Skalare und Vektoren: wo die Grenze verläuft",
+                                "format_id": "fb2a0b22-0c9c-4a13-87dd-caa124a444db"
+                            }
+                        ],
+                        "format_name": "Überschrift 4"
+                    }
+                ],
+                "format_name": "Überschrift 4",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,23",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,23,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,23,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Nicht jede Größe lässt sich leicht als Skalar oder Vektor einordnen. Temperatur, Masse, Preis sind Skalare. Kraft, Geschwindigkeit, Verschiebung sind Vektoren. Und die Temperatur an jedem Punkt eines Zimmers? Das ist ein Feld: ein Skalar an jedem Punkt. Die Geschwindigkeit eines Flusses an jedem Punkt ist ein Vektorfeld. Die Unterscheidung selbst zeigt, welche Operationen sinnvoll sind: Skalare kann man \"größer—kleiner\" vergleichen, Vektoren nicht. Die Frage \"Was ist größer: der Wind (3, 4) oder der Wind (5, 0)?\" ist unzulässig, solange kein Vergleichsmaß gewählt ist — die Länge des Vektors, der Winkel zu einer gegebenen Richtung oder die Projektion auf eine Himmelsrichtung.",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Standardtext"
+                    }
+                ],
+                "format_name": "Standardtext",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,24",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,24,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,24,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Der typische Fehler eines Anfängers ist, einen Vektor mit einer Zahl zu \"addieren\" oder Vektoren nach einer einzigen Komponente zu vergleichen. Die richtige Gewohnheit: zuerst fragen, um welche Eigenschaft es geht. Die Länge ist eine Zahl — sie vergleichen wir. Die Richtung ist ein Strahl — wir messen sie durch einen Winkel. Der Vektor selbst ist ein ganzheitliches Objekt: weder das eine noch das andere für sich.",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Standardtext"
+                    }
+                ],
+                "format_name": "Standardtext",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,25",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,25,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,25,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Ein wenig Geschichte",
+                                "format_id": "fb2a0b22-0c9c-4a13-87dd-caa124a444db"
+                            }
+                        ],
+                        "format_name": "Überschrift 4"
+                    }
+                ],
+                "format_name": "Überschrift 4",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,26",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,26,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,26,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Das Wort \"Vektor\" (von lateinisch vector, \"Träger\") brachte William Hamilton in den 1840er-Jahren in Arbeiten über Quaternionen in Umlauf. Unabhängig davon und sogar früher baute Hermann Grassmann eine \"Ausdehnungslehre\" — eine abstrakte Algebra gerichteter Strecken, die ihrer Zeit ein halbes Jahrhundert voraus war. Ingenieure und Physiker (Gibbs und Heaviside) \"verpackten\" später den bequemen Teil der Theorie in die moderne Vektoranalysis — heute ist sie die Arbeitssprache der Mechanik, Elektrodynamik und Computergrafik.",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Standardtext"
+                    }
+                ],
+                "format_name": "Standardtext",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,27",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,27,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,27,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "Ein Vektor ist also eine Länge zusammen mit einer Richtung. Weiter geht es mit ",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            },
+                            {
+                                "id": "0,27,0,1",
+                                "type": 39,
+                                "level": 1,
+                                "elements": "den Koordinaten eines Vektors",
+                                "format_id": "e2d6b7b0-4f0a-4e7d-bcd5-ccde790664c7",
+                                "url": "./Koordinaten eines Vektors.yut"
+                            },
+                            {
+                                "id": "0,27,0,2",
+                                "type": 4,
+                                "level": 1,
+                                "elements": ": die Zahlensprache, die Geometrie in Arithmetik verwandelt.",
+                                "format_id": "0fbf9876-e27a-444d-bc03-0b6df602bce4"
+                            }
+                        ],
+                        "format_name": "Standardtext"
+                    }
+                ],
+                "format_name": "Standardtext",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,28",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,28,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,28,0,0",
+                                "type": 4,
+                                "level": 1,
+                                "elements": "",
+                                "format_id": "25375d1d-ffd5-4bde-94e3-4b3f1fae030f"
+                            }
+                        ],
+                        "format_name": "Standardtext"
+                    }
+                ],
+                "format_name": "Standardtext",
+                "format_alignment": 0
+            },
+            {
+                "id": "0,29",
+                "type": 2,
+                "level": 1,
+                "elements": [
+                    {
+                        "id": "0,29,0",
+                        "type": 3,
+                        "level": 1,
+                        "elements": [
+                            {
+                                "id": "0,29,0,0",
+                                "type": 39,
+                                "level": 1,
+                                "elements": "Koordinaten eines Vektors ->",
+                                "format_id": "e2d6b7b0-4f0a-4e7d-bcd5-ccde790664c7",
+                                "url": "./Koordinaten eines Vektors.yut"
+                            }
+                        ],
+                        "format_name": "Standardtext"
+                    }
+                ],
+                "format_name": "Standardtext",
+                "format_alignment": 0
+            }
+        ]
+    },
+    "caret": {
+        "id": "0,0,0,0"
+    },
+    "selection": []
+}
